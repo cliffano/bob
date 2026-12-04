@@ -1,19 +1,21 @@
 ---
 name: Upgrade Dependencies
 on: [workflow_dispatch]
+permissions:
+  contents: read
 jobs:
   build:
     runs-on: ubuntu-26.04
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           token: ${{ secrets.STUDIO_GITHUB_TOKEN }}
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '26'
       - run: npm install -g bob@5.3.0
       - run: bob updep build
-      - uses: cliffano/save-changes-action@v2.0.0
+      - uses: cliffano/save-changes-action@422c9bac1b95ead2b5739382d7f6d18bc53aefa3 # v2.0.0
         with:
           message: "Upgrade dependencies to latest"
           github_token: ${{ secrets.STUDIO_GITHUB_TOKEN }}
