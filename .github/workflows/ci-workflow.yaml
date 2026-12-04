@@ -19,10 +19,13 @@ jobs:
           node-version: ${{ matrix.node }}
       - run: make deps
       - run: make ci
+      # Upload coverage from the first matrix job only, avoiding Coveralls closed build error
       - uses: coverallsapp/github-action@v2.3.6
+        if: strategy.job-index == 0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path-to-lcov: .bob/coverage/c8/lcov.info
+          fail-on-error: false
       - uses: peaceiris/actions-gh-pages@v4
         if: github.event_name != 'pull_request'
         with:
