@@ -6,9 +6,11 @@ name: Publish
       - '*'
 permissions:
   contents: read
-  id-token: write
 jobs:
   build:
+    permissions:
+      contents: read
+      id-token: write
     runs-on: ubuntu-26.04
     steps:
       - uses: actions/checkout@v7
