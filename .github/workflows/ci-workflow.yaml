@@ -13,23 +13,34 @@ jobs:
         node: [ '22', '24', '26' ]
     name: node ${{ matrix.node }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           set-safe-directory: ${{ github.workspace }}
-      - uses: actions/setup-node@v7
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: ${{ matrix.node }}
       - run: make deps
       - run: make ci
       # Upload coverage from the first matrix job only, avoiding Coveralls closed build error
-      - uses: coverallsapp/github-action@v2.3.6
+      - uses: coverallsapp/github-action@648a8eb78e6d50909eff900e4ec85cab4524a45b # v2.3.6
         if: strategy.job-index == 0
         with:
           github-token: ${{ secrets.GITHUB_TOKEN }}
           path-to-lcov: .bob/coverage/c8/lcov.info
           fail-on-error: false
-      - uses: peaceiris/actions-gh-pages@v4
+      - uses: peaceiris/actions-gh-pages@84c30a85c19949d7eee79c4ff27748b70285e453 # v4.1.0
         if: github.event_name != 'pull_request'
         with:
           github_token: ${{ secrets.STUDIO_GITHUB_TOKEN }}
           publish_dir: .bob
+  ci:
+    name: CI
+    needs: build
+    if: always()
+    runs-on: ubuntu-slim
+    steps:
+      - name: Verify CI results
+        run: |
+          if [ "${{ needs.build.result }}" != "success" ]; then
+            exit 1
+          fi
