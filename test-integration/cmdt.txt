@@ -1,6 +1,6 @@
-Using directory: .bob/test-integration/cmdt-1796434760890-2930
+Using directory: .bob/test-integration/cmdt-1796434825967-2999
 
-test-integration/commands.yml (node:2930) Warning: Accessing non-existent property 'padLevels' of module exports inside circular dependency
+test-integration/commands.yml (node:2999) Warning: Accessing non-existent property 'padLevels' of module exports inside circular dependency
 (Use `node --trace-warnings ...` to show where the warning was created)
 .........
 9 tests, 9 successes, 0 failure
