@@ -174,6 +174,31 @@ describe("testbob - commands", function () {
       referee.assert.equals(results[0].meta.type, "jshint");
     });
   });
+
+  it("should skip null command parts when constructing commands", function () {
+    const bob = new Bob({ bobMode: "robot" });
+    const taskNames = ["lint"];
+    const settings = {
+      appConfig: {},
+      bobTasks: {
+        lint: {
+          default: "eslint",
+          types: {
+            eslint: {
+              bin: "eslint",
+              preOpts: null,
+              args: "lib/",
+              postOpts: null,
+            },
+          },
+        },
+      },
+    };
+    bob._commands(taskNames, settings, function (err, results) {
+      referee.assert.equals(err, null);
+      referee.assert.equals(results[0].exec, "eslint lib/");
+    });
+  });
 });
 
 describe("testbob - taskTypeNames", function () {

@@ -6,6 +6,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Added
+- Add fast-check property-based tests
+
+### Fixed
+- Pass error to callback instead of crashing when .bob.json or a task file is not valid JSON
+- Pass error to callback when .bob.json is not a JSON object
+- Skip null command parts instead of crashing when constructing commands
+
 ### Changed
 - Upgrade Suntory to 1.13.0
 - Upgrade workflow runner to Ubuntu 26.04
