@@ -62,6 +62,44 @@ describe("testconfig - load", function () {
     });
   });
 
+  it("should pass error to callback when config file is not valid JSON", function (done) {
+    this.mockFs
+      .expects("exists")
+      .withArgs("somedir/.bob.json")
+      .callsArgWith(1, true);
+    this.mockFs
+      .expects("readFile")
+      .withArgs("somedir/.bob.json")
+      .callsArgWith(1, null, "{ invalid");
+    config.load(["sometask"], "somedir", function (err, result) {
+      referee.assert.match(
+        err.message,
+        /^Invalid JSON in somedir\/.bob.json: /,
+      );
+      referee.assert.isUndefined(result);
+      done();
+    });
+  });
+
+  it("should pass error to callback when config file is not a JSON object", function (done) {
+    this.mockFs
+      .expects("exists")
+      .withArgs("somedir/.bob.json")
+      .callsArgWith(1, true);
+    this.mockFs
+      .expects("readFile")
+      .withArgs("somedir/.bob.json")
+      .callsArgWith(1, null, "null");
+    config.load(["sometask"], "somedir", function (err, result) {
+      referee.assert.equals(
+        err.message,
+        "Invalid config in somedir/.bob.json: not a JSON object",
+      );
+      referee.assert.isUndefined(result);
+      done();
+    });
+  });
+
   it("should pass error when an error occurs while reading config file", function (done) {
     this.mockFs
       .expects("exists")

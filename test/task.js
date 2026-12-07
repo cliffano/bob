@@ -49,6 +49,25 @@ describe("testtask - load", function () {
     );
   });
 
+  it("should pass error to callback when a task file is not valid JSON", function (done) {
+    this.mockFs
+      .expects("access")
+      .withArgs("somedir/sometask.json", fs.constants.F_OK, sinon.match.func)
+      .callsArgWith(2);
+    this.mockFs
+      .expects("readFile")
+      .withArgs("somedir/sometask.json")
+      .callsArgWith(1, null, "{ invalid");
+    task.load(["sometask"], "somedir", function (err, results) {
+      referee.assert.match(
+        err.message,
+        /^Invalid JSON in task file sometask.json: /,
+      );
+      referee.assert.isUndefined(results);
+      done();
+    });
+  });
+
   it("should pass results to callback when all task files exist", function (done) {
     this.mockFs
       .expects("access")

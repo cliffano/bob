@@ -21,7 +21,10 @@ jobs:
           node-version: '26'
           registry-url: https://registry.npmjs.org
       - run: npm install
-      - run: make publish
+      - name: Publish package to npm
+        run: |
+          # make publish runs npm pack, then npm publish of the packed tarball
+          make publish
       - name: Generate SLSA provenance subject hashes
         id: hash
         run: |
