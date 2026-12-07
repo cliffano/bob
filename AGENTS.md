@@ -918,6 +918,7 @@ Follow these conventions when adding or changing workflows:
 - **GitHub-specific logic goes in workflows, generic logic goes in Makefile targets.** For example, `npm pack` and `npm publish` live in the `make publish` target, while creating a GitHub Release lives in the Publish workflow. Workflows should call Makefile targets rather than duplicate build commands.
 - **Least-privilege permissions.** Set `permissions: contents: read` at the top level of every workflow, and grant write permissions (e.g. `contents: write`, `id-token: write`) only on the jobs that need them. Avoid giving write permissions to jobs that install or run third-party dependencies.
 - **Pin actions to commit SHAs.** Reference every action by its full commit SHA with the version as a comment, e.g. `actions/checkout@<sha> # v7.0.1`. Dependabot understands this format and keeps both the SHA and the comment up to date. The only exception is `slsa-framework/slsa-github-generator`, which must be referenced by version tag because it rejects commit SHA references.
+- **Keep the Publish workflow detectable.** The OpenSSF Scorecard Packaging check looks for an `actions/setup-node` step with `registry-url: https://registry.npmjs.org` and a `run` step whose text matches `npm.*publish`. The publish step calls `make publish`, so keep the shell comment mentioning `npm publish` in that `run` step.
 - **Runners.** Use `ubuntu-slim` for lightweight jobs (e.g. status checks, releases) and the full Ubuntu runner for builds. Custom runner labels are declared in `.github/actionlint.yaml` so that actionlint does not flag them.
 
 ## Repository Governance
@@ -933,13 +934,14 @@ The `.github/` directory contains the following governance files:
 
 This project follows practices measured by the [OpenSSF Scorecard](https://github.com/ossf/scorecard). Do not remove or weaken them without a deliberate decision:
 
-| Practice                                            | Scorecard check                |
-| --------------------------------------------------- | ------------------------------ |
-| Top-level read-only and job-level write permissions | Token-Permissions              |
-| Actions pinned to commit SHAs                       | Pinned-Dependencies            |
-| Dependabot configuration                            | Dependency-Update-Tool         |
-| `SECURITY.md` policy                                | Security-Policy                |
-| CodeQL analysis                                     | SAST                           |
-| SLSA provenance on GitHub Releases                  | Signed-Releases                |
-| fast-check property-based tests                     | Fuzzing                        |
-| `CODEOWNERS` and the required `CI` status check     | Code-Review, Branch-Protection |
+| Practice                                             | Scorecard check                |
+| ---------------------------------------------------- | ------------------------------ |
+| Top-level read-only and job-level write permissions  | Token-Permissions              |
+| Actions pinned to commit SHAs                        | Pinned-Dependencies            |
+| Dependabot configuration                             | Dependency-Update-Tool         |
+| `SECURITY.md` policy                                 | Security-Policy                |
+| CodeQL analysis                                      | SAST                           |
+| SLSA provenance on GitHub Releases                   | Signed-Releases                |
+| fast-check property-based tests                      | Fuzzing                        |
+| `CODEOWNERS` and the required `CI` status check      | Code-Review, Branch-Protection |
+| Publish workflow `run` step mentioning `npm publish` | Packaging                      |
