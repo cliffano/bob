@@ -44,11 +44,11 @@
   <div class="row">
     <div class="col-md-6">
       <h2 class="header">Maintainability <a href="http://blogs.msdn.com/b/codeanalysis/archive/2007/11/20/maintainability-index-range-and-meaning.aspx"><i class="icon icon-info-sign" rel="popover" data-placement="top" data-trigger="hover" data-content="A value between 0 and 100 that represents the relative ease of maintaining the code. A high value means better maintainability." data-original-title="Maintainability Index"  data-container="body"></i></a></h2>
-      <p class="stat">78.31</p>
+      <p class="stat">71.42</p>
     </div>
     <div class="col-md-6">
       <h2 class="header">Lines of code <i class="icon icon-info-sign" rel="popover" data-placement="top" data-trigger="hover" data-content="Source Lines of Code / Logical Lines of Code" data-original-title="SLOC/LSLOC" data-container="body"></i></h2>
-      <p class="stat">45</p>
+      <p class="stat">71</p>
     </div>
   </div>
   <div class="row historical">
@@ -62,11 +62,11 @@
   <div class="row">
     <div class="col-md-6">
       <h2 class="header">Difficulty  <a href="http://en.wikipedia.org/wiki/Halstead_complexity_measures"><i class="icon icon-info-sign" rel="popover" data-placement="top" data-trigger="hover" data-content="The difficulty measure is related to the difficulty of the program to write or understand." data-original-title="Difficulty" data-container="body"></i></a></h2>
-      <p class="stat">16.67</p>
+      <p class="stat">27.89</p>
     </div>
     <div class="col-md-6">
       <h2 class="header">Estimated Errors  <a href="http://en.wikipedia.org/wiki/Halstead_complexity_measures"><i class="icon icon-info-sign" rel="popover" data-placement="top" data-trigger="hover" data-content="Halstead's delivered bugs is an estimate for the number of errors in the implementation." data-original-title="Delivered Bugs" data-container="body"></i></a></h2>
-      <p class="stat">0.17</p>
+      <p class="stat">0.32</p>
     </div>
   </div>
 </div>
@@ -98,6 +98,7 @@
 &quot;use strict&quot;;
 import fs from &quot;fs&quot;;
 import p from &quot;path&quot;;
+import util from &quot;util&quot;;
 
 /**
  * Load and filter Bob application configuration file.
@@ -109,24 +110,49 @@ import p from &quot;path&quot;;
  */
 function load(taskNames, dir, cb) {
   const file = p.join(dir, &quot;.bob.json&quot;);
-  // TODO: add validation
   fs.exists(file, (exists) =&gt; {
     if (exists) {
       fs.readFile(file, (err, data) =&gt; {
-        if (!err) {
-          data = JSON.parse(data);
-          Object.keys(data).forEach((key) =&gt; {
-            if (taskNames.indexOf(key) === -1) {
-              delete data[key];
-            }
-          });
+        if (err) {
+          cb(err);
+        } else {
+          _parse(file, data, taskNames, cb);
         }
-        cb(err, data);
       });
     } else {
       cb(null, {});
     }
   });
+}
+
+/**
+ * Parse config file content, keeping only the fields in taskNames.
+ * Invalid JSON, or JSON that is not an object, is passed to cb as an error.
+ *
+ * @private
+ * @param {String} file - path to the config file, used in error messages
+ * @param {String|Buffer} data - content of the config file
+ * @param {Array} taskNames - an array of task names
+ * @param {Function} cb - standard cb(err, result) callback
+ */
+function _parse(file, data, taskNames, cb) {
+  let config;
+  try {
+    config = JSON.parse(data);
+  } catch (err) {
+    cb(new Error(util.format(&quot;Invalid JSON in %s: %s&quot;, file, err.message)));
+    return;
+  }
+  if (config === null || typeof config !== &quot;object&quot; || Array.isArray(config)) {
+    cb(new Error(util.format(&quot;Invalid config in %s: not a JSON object&quot;, file)));
+  } else {
+    Object.keys(config).forEach((key) =&gt; {
+      if (taskNames.indexOf(key) === -1) {
+        delete config[key];
+      }
+    });
+    cb(null, config);
+  }
 }
 
 const exports = {

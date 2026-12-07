@@ -1,8 +1,14 @@
-(node:3304) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
+(node:3223) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
  Automatic extension resolution of the "main" field is deprecated for ES modules.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 
 [0m[0m
+[0m  bob - _taskTypeNames[0m
+  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m
+
+[0m  bob - _commands[0m
+  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m
+
 [0m  testbob - build[0m
   [32m  [32m✔[39m[0m[90m should construct commands and pass them to series[0m
   [32m  [32m✔[39m[0m[90m should pass error to callback when initialisation causes error[0m
@@ -15,6 +21,7 @@
 [0m  testbob - commands[0m
   [32m  [32m✔[39m[0m[90m should construct commands and pass them to callback[0m
   [32m  [32m✔[39m[0m[90m should construct commands with pre and post opts and pass them to callback[0m
+  [32m  [32m✔[39m[0m[90m should skip null command parts when constructing commands[0m
 
 [0m  testbob - taskTypeNames[0m
   [32m  [32m✔[39m[0m[90m should get task type from app config when available[0m
@@ -25,10 +32,16 @@
   [32m  [32m✔[39m[0m[90m should log error message when an error occured and there is no error code[0m
   [32m  [32m✔[39m[0m[90m should log failure message when an error occured with exit code[0m
 
+[0m  config - load[0m
+  [32m  [32m✔[39m[0m[90m should keep exactly the config fields named in taskNames when config is a JSON object[0m
+  [32m  [32m✔[39m[0m[90m should either pass a config object or an error to callback when config file has any content[0m
+
 [0m  testconfig - load[0m
   [32m  [32m✔[39m[0m[90m should pass empty object when config file does not exist[0m
   [32m  [32m✔[39m[0m[90m should pass specified task in config object when config file exists[0m
   [32m  [32m✔[39m[0m[90m should not pass specified task in config object when task does not exist[0m
+  [32m  [32m✔[39m[0m[90m should pass error to callback when config file is not valid JSON[0m
+  [32m  [32m✔[39m[0m[90m should pass error to callback when config file is not a JSON object[0m
   [32m  [32m✔[39m[0m[90m should pass error when an error occurs while reading config file[0m
 
 [0m  testrunner - exec[0m
@@ -37,10 +50,14 @@
   [32m  [32m✔[39m[0m[90m should pass error when an error occurs while executing command[0m
 somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0m
 
+[0m  task - load[0m
+  [32m  [32m✔[39m[0m[90m should either pass all parsed tasks or an error to callback when task files have any content[0m
+
 [0m  testtask - load[0m
   [32m  [32m✔[39m[0m[90m should pass error to callback when one of the task files do not exist[0m
+  [32m  [32m✔[39m[0m[90m should pass error to callback when a task file is not valid JSON[0m
   [32m  [32m✔[39m[0m[90m should pass results to callback when all task files exist[0m
 
 
-[92m [0m[32m 23 passing[0m[90m (21ms)[0m
+[92m [0m[32m 32 passing[0m[90m (138ms)[0m
 
