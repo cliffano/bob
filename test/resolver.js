@@ -158,6 +158,17 @@ describe("resolver - resolve", function () {
     );
   });
 
+  it("should leave reference unchanged when package name is a Node.js built-in module", function () {
+    this.existingFiles.push("/app/node_modules/fs/package.json");
+    referee.assert.equals(
+      resolver.resolve(
+        "{bob}/node_modules/fs/index.js",
+        "/app/node_modules/bob",
+      ),
+      "{bob}/node_modules/fs/index.js",
+    );
+  });
+
   it("should leave bin reference unchanged when package doesn't declare the bin", function () {
     this.existingFiles.push("/app/node_modules/mocha/package.json");
     this.packageJsons["/app/node_modules/mocha/package.json"] = JSON.stringify({
