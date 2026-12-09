@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Added
 - Add fast-check property-based tests
+- Support local installation as a devDependency by resolving dependency paths from Node.js module lookup paths, instead of assuming they are nested under Bob's installation directory
 
 ### Fixed
 - Pass error to callback instead of crashing when .bob.json or a task file is not valid JSON

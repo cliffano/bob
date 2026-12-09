@@ -1,5 +1,6 @@
 "use strict";
 import Bob from "../lib/bob.js";
+import fs from "fs";
 import config from "../lib/config.js";
 import runner from "../lib/runner.js";
 import task from "../lib/task.js";
@@ -223,5 +224,44 @@ describe("testbob - taskTypeNames", function () {
     const bob = new Bob({});
     const taskTypeNames = bob._taskTypeNames("task1", settings);
     referee.assert.equals(taskTypeNames, ["type1"]);
+  });
+});
+
+describe("testbob - commands with local installation", function () {
+  afterEach(function () {
+    sinon.restore();
+  });
+
+  it("should resolve hoisted dependency bin when bob is installed locally", function (done) {
+    sinon
+      .stub(fs, "existsSync")
+      .callsFake((file) => file === "/app/node_modules/mocha/package.json");
+    sinon
+      .stub(fs, "readFileSync")
+      .withArgs("/app/node_modules/mocha/package.json")
+      .returns(JSON.stringify({ bin: { mocha: "./bin/mocha.js" } }));
+    const bob = new Bob({ bobDir: "/app/node_modules/bob", bobMode: "robot" });
+    const settings = {
+      appConfig: {},
+      bobTasks: {
+        test: {
+          default: "mocha",
+          types: {
+            mocha: {
+              bin: "{bob}/node_modules/.bin/mocha",
+              args: "test/",
+            },
+          },
+        },
+      },
+    };
+    bob._commands(["test"], settings, function (err, results) {
+      referee.assert.equals(err, null);
+      referee.assert.equals(
+        results[0].exec,
+        "/app/node_modules/mocha/bin/mocha.js test/",
+      );
+      done();
+    });
   });
 });
