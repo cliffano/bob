@@ -1,13 +1,13 @@
-(node:3227) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
+(node:3342) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
  Automatic extension resolution of the "main" field is deprecated for ES modules.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 
 [0m[0m
 [0m  bob - _taskTypeNames[0m
-  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m
+  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m[33m (42ms)[0m
 
 [0m  bob - _commands[0m
-  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m
+  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (49ms)[0m
 
 [0m  testbob - build[0m
   [32m  [32m✔[39m[0m[90m should construct commands and pass them to series[0m
@@ -27,6 +27,9 @@
   [32m  [32m✔[39m[0m[90m should get task type from app config when available[0m
   [32m  [32m✔[39m[0m[90m should get task type from bob tasks when app config is not available[0m
 
+[0m  testbob - commands with local installation[0m
+  [32m  [32m✔[39m[0m[90m should resolve hoisted dependency bin when bob is installed locally[0m
+
 [0m  testcli - exec[0m
   [32m  [32m✔[39m[0m[90m should contain commands with actions[0m
   [32m  [32m✔[39m[0m[90m should log error message when an error occured and there is no error code[0m
@@ -44,6 +47,26 @@
   [32m  [32m✔[39m[0m[90m should pass error to callback when config file is not a JSON object[0m
   [32m  [32m✔[39m[0m[90m should pass error when an error occurs while reading config file[0m
 
+[0m  resolver - resolve - fuzz[0m
+  [32m  [32m✔[39m[0m[90m should return command unchanged when it has no node_modules reference[0m
+  [32m  [32m✔[39m[0m[90m should always return a string when package json has any content[0m
+
+[0m  resolver - resolve[0m
+  [32m  [32m✔[39m[0m[90m should return command unchanged when bob directory is undefined[0m
+  [32m  [32m✔[39m[0m[90m should return command unchanged when bob directory is relative[0m
+  [32m  [32m✔[39m[0m[90m should return command unchanged when it has no node_modules reference[0m
+  [32m  [32m✔[39m[0m[90m should resolve package path to nested directory when bob is installed globally[0m
+  [32m  [32m✔[39m[0m[90m should resolve package path to hoisted directory when bob is installed locally[0m
+  [32m  [32m✔[39m[0m[90m should prefer nested directory when package is both nested and hoisted[0m
+  [32m  [32m✔[39m[0m[90m should resolve package directory without trailing path[0m
+  [32m  [32m✔[39m[0m[90m should resolve scoped package path[0m
+  [32m  [32m✔[39m[0m[90m should resolve bin to file declared in package bin object[0m
+  [32m  [32m✔[39m[0m[90m should resolve bin to file declared in package bin string[0m
+  [32m  [32m✔[39m[0m[90m should resolve multiple references in a single command[0m
+  [32m  [32m✔[39m[0m[90m should leave reference unchanged when package can't be found[0m
+  [32m  [32m✔[39m[0m[90m should leave bin reference unchanged when package doesn't declare the bin[0m
+  [32m  [32m✔[39m[0m[90m should leave bin reference unchanged when package json is invalid[0m
+
 [0m  testrunner - exec[0m
 
 [0m  testrunner - execSeries[0m
@@ -59,5 +82,5 @@ somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0
   [32m  [32m✔[39m[0m[90m should pass results to callback when all task files exist[0m
 
 
-[92m [0m[32m 32 passing[0m[90m (124ms)[0m
+[92m [0m[32m 49 passing[0m[90m (252ms)[0m
 
