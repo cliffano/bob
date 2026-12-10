@@ -6,7 +6,7 @@ Security updates are provided for the latest released version of this project. U
 
 ## Reporting a Vulnerability
 
-If you discover a security vulnerability, please report it privately using GitHub's private vulnerability reporting feature, available under the Security tab of this repository.
+If you discover a security vulnerability, please report it privately using [GitHub's private vulnerability reporting](https://github.com/cliffano/bob/security/advisories/new) feature, available under the Security tab of this repository.
 
 Please do not disclose security vulnerabilities through public GitHub issues, pull requests, or discussions.
 
