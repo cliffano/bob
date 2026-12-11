@@ -4,21 +4,20 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
-
+## 5.4.0 - 2026-12-11
 ### Added
 - Add fast-check property-based tests
 - Support local installation as a devDependency by resolving dependency paths from Node.js module lookup paths, instead of assuming they are nested under Bob's installation directory
-
-### Fixed
-- Pass error to callback instead of crashing when .bob.json or a task file is not valid JSON
-- Pass error to callback when .bob.json is not a JSON object
-- Skip null command parts instead of crashing when constructing commands
 
 ### Changed
 - Upgrade Suntory to 1.13.0
 - Upgrade workflow runner to Ubuntu 26.04
 - Replace Copilot instructions with AGENTS.md
+
+### Fixed
+- Pass error to callback instead of crashing when .bob.json or a task file is not valid JSON
+- Pass error to callback when .bob.json is not a JSON object
+- Skip null command parts instead of crashing when constructing commands
 
 ## 5.3.0 - 2026-07-03
 ### Added
