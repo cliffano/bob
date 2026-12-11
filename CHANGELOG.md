@@ -16,6 +16,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Skip null command parts instead of crashing when constructing commands
 
 ### Changed
+- Refresh package-lock.json after upgrading dependencies in updep task, keeping it in sync with package.json for npm ci
 - Upgrade Suntory to 1.13.0
 - Upgrade workflow runner to Ubuntu 26.04
 - Replace Copilot instructions with AGENTS.md

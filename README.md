@@ -78,7 +78,7 @@ In alphabetical order.
 | test | Execute unit test files in test/ directory | [mocha](https://mochajs.org/) | [npm](http://www.npmjs.org) |
 | test-acceptance | Execute acceptance test files in test-acceptance/ directory | [mocha](https://mochajs.org/) | [cucumber](http://github.com/cucumber/cucumber-js) |
 | test-integration | Execute integration test files in test-integration/ directory | [mocha](https://mochajs.org/) | [cmdt](http://github.com/cliffano/cmdt) |
-| updep | Upgrade all dependencies to latest version | [pkjutil](http://github.com/cliffano/pkjutil) | - |
+| updep | Upgrade all dependencies to latest version, then refresh package-lock.json to match | [pkjutil](http://github.com/cliffano/pkjutil) + [npm](http://www.npmjs.org) | - |
 
 ## Config
 

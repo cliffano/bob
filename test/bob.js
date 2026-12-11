@@ -1,6 +1,8 @@
 "use strict";
 import Bob from "../lib/bob.js";
 import fs from "fs";
+import p from "path";
+import { fileURLToPath } from "url";
 import config from "../lib/config.js";
 import runner from "../lib/runner.js";
 import task from "../lib/task.js";
@@ -224,6 +226,51 @@ describe("testbob - taskTypeNames", function () {
     const bob = new Bob({});
     const taskTypeNames = bob._taskTypeNames("task1", settings);
     referee.assert.equals(taskTypeNames, ["type1"]);
+  });
+
+  it("should keep multiple default task types from bob tasks in order", function () {
+    const settings = {
+      appConfig: {},
+      bobTasks: {
+        task1: { default: ["type1", "type2"] },
+      },
+    };
+    const bob = new Bob({});
+    const taskTypeNames = bob._taskTypeNames("task1", settings);
+    referee.assert.equals(taskTypeNames, ["type1", "type2"]);
+  });
+});
+
+describe("testbob - updep task", function () {
+  it("should upgrade dependencies then refresh the lockfile", function (done) {
+    const bobDir = p.resolve(p.dirname(fileURLToPath(import.meta.url)), "..");
+    const settings = {
+      appConfig: {},
+      bobTasks: {
+        updep: JSON.parse(
+          fs.readFileSync(p.join(bobDir, "conf", "tasks", "updep.json")),
+        ),
+      },
+    };
+    const bob = new Bob({ appDir: "/someappdir", bobDir: bobDir });
+    bob._commands(["updep"], settings, function (err, commands) {
+      referee.assert.isNull(err);
+      referee.assert.equals(commands.length, 2);
+      referee.assert.equals(commands[0].meta, {
+        task: "updep",
+        type: "pkjutil",
+      });
+      referee.assert.match(
+        commands[0].exec,
+        /pkjutil --file \/someappdir\/package\.json upgrade-dependencies$/,
+      );
+      referee.assert.equals(commands[1].meta, { task: "updep", type: "npm" });
+      referee.assert.equals(
+        commands[1].exec,
+        "npm install --package-lock-only",
+      );
+      done();
+    });
   });
 });
 
