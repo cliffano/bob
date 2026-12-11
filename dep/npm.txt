@@ -1,5 +1,5 @@
 npm warn EBADENGINE Unsupported engine {
-npm warn EBADENGINE   package: 'bob@5.4.0',
+npm warn EBADENGINE   package: 'bob@5.4.1-pre.0',
 npm warn EBADENGINE   required: { node: "'>= 22.0.0'" },
 npm warn EBADENGINE   current: { node: 'v26.13.1', npm: '11.20.0' }
 npm warn EBADENGINE }
