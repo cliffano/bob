@@ -1,15 +1,15 @@
 npm warn EBADENGINE Unsupported engine {
 npm warn EBADENGINE   package: 'bob@5.5.1-pre.0',
 npm warn EBADENGINE   required: { node: "'>= 22.0.0'" },
-npm warn EBADENGINE   current: { node: 'v22.23.5', npm: '10.9.9' }
+npm warn EBADENGINE   current: { node: 'v26.13.1', npm: '11.20.0' }
 npm warn EBADENGINE }
 npm warn EBADENGINE Unsupported engine {
 npm warn EBADENGINE   package: 'pkjutil@1.0.1',
 npm warn EBADENGINE   required: { node: "'>= 4.0.0'" },
-npm warn EBADENGINE   current: { node: 'v22.23.5', npm: '10.9.9' }
+npm warn EBADENGINE   current: { node: 'v26.13.1', npm: '11.20.0' }
 npm warn EBADENGINE }
 
-changed 1 package, and audited 735 packages in 1s
+changed 1 package, and audited 735 packages in 740ms
 
 118 packages are looking for funding
   run `npm fund` for details
