@@ -7,7 +7,7 @@ jobs:
   build:
     runs-on: ubuntu-slim
     steps:
-      - uses: cliffano/release-action@9d5f00f28fb1de18207654d57594ae1f543caa27 #v2.3.0
+      - uses: cliffano/release-action@9d5f00f28fb1de18207654d57594ae1f543caa27 # v2.3.0
         with:
           release_type: 'major'
           release_branch: 'release/${{ github.run_id }}'
