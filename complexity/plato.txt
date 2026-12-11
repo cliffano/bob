@@ -22,4 +22,6 @@ SyntaxError: Unexpected token, expected ( (55:10)
     at pp$1.parseBlock (/home/runner/work/bob/bob/node_modules/babylon/lib/index.js:2247:8)
     at pp$3.parseFunctionBody (/home/runner/work/bob/bob/node_modules/babylon/lib/index.js:4235:22)
     at Parser.parseFunctionBody (/home/runner/work/bob/bob/node_modules/babylon/lib/index.js:5897:20)
+(node:3672) [DEP0187] DeprecationWarning: Passing invalid argument types to fs.existsSync is deprecated
+(Use `node --trace-deprecation ...` to show where the warning was created)
 Done!
