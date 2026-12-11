@@ -1,17 +1,17 @@
-(node:3285) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
+(node:3086) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
  Automatic extension resolution of the "main" field is deprecated for ES modules.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 test | /home/runner/work/bob/bob/node_modules/mocha/bin/mocha.js --colors --reporter spec --recursive test/
-(node:3304) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
+(node:3105) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
  Automatic extension resolution of the "main" field is deprecated for ES modules.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 
 [0m[0m
 [0m  bob - _taskTypeNames[0m
-  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m[33m (51ms)[0m
+  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m
 
 [0m  bob - _commands[0m
-  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (65ms)[0m
+  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (57ms)[0m
 
 [0m  testbob - build[0m
   [32m  [32m✔[39m[0m[90m should construct commands and pass them to series[0m
@@ -40,7 +40,7 @@ test | /home/runner/work/bob/bob/node_modules/mocha/bin/mocha.js --colors --repo
   [32m  [32m✔[39m[0m[90m should log failure message when an error occured with exit code[0m
 
 [0m  config - load[0m
-  [32m  [32m✔[39m[0m[90m should keep exactly the config fields named in taskNames when config is a JSON object[0m[33m (51ms)[0m
+  [32m  [32m✔[39m[0m[90m should keep exactly the config fields named in taskNames when config is a JSON object[0m
   [32m  [32m✔[39m[0m[90m should either pass a config object or an error to callback when config file has any content[0m
 
 [0m  testconfig - load[0m
@@ -79,7 +79,7 @@ test | /home/runner/work/bob/bob/node_modules/mocha/bin/mocha.js --colors --repo
 somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0m
 
 [0m  task - load[0m
-  [32m  [32m✔[39m[0m[90m should either pass all parsed tasks or an error to callback when task files have any content[0m[33m (39ms)[0m
+  [32m  [32m✔[39m[0m[90m should either pass all parsed tasks or an error to callback when task files have any content[0m
 
 [0m  testtask - load[0m
   [32m  [32m✔[39m[0m[90m should pass error to callback when one of the task files do not exist[0m
@@ -87,7 +87,7 @@ somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0
   [32m  [32m✔[39m[0m[90m should pass results to callback when all task files exist[0m
 
 
-[92m [0m[32m 50 passing[0m[90m (309ms)[0m
+[92m [0m[32m 50 passing[0m[90m (230ms)[0m
 
 SUCCESS | exit code 0
 --------------|---------|----------|---------|---------|-------------------

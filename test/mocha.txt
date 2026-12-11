@@ -1,4 +1,4 @@
-(node:3324) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
+(node:3125) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
  Automatic extension resolution of the "main" field is deprecated for ES modules.
 (Use `node --trace-deprecation ...` to show where the warning was created)
 
@@ -7,7 +7,7 @@
   [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m
 
 [0m  bob - _commands[0m
-  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (50ms)[0m
+  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (38ms)[0m
 
 [0m  testbob - build[0m
   [32m  [32m✔[39m[0m[90m should construct commands and pass them to series[0m
@@ -83,5 +83,5 @@ somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0
   [32m  [32m✔[39m[0m[90m should pass results to callback when all task files exist[0m
 
 
-[92m [0m[32m 50 passing[0m[90m (210ms)[0m
+[92m [0m[32m 50 passing[0m[90m (171ms)[0m
 
