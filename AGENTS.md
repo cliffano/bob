@@ -24,8 +24,10 @@ This document outlines the common conventions that apply across the Node.js proj
 ```bash
 npm install package_name          # Add to runtime deps
 npm install --save-dev pkg_name   # Add to dev deps
-make deps                         # Install all deps
+make deps                         # Install all deps exactly as locked (npm ci)
 ```
+
+Always commit `package-lock.json` together with `package.json`. `make deps` runs `npm ci`, which fails when the two are out of sync, and so do the CI and Publish workflows.
 
 ## Project Structure
 
@@ -72,7 +74,7 @@ project/
 
 This Node.js project uses **Suntory** as a standard build automation tool that unifies the build pipeline across all projects. The Makefile is sourced from the Suntory project and managed via `make update-to-latest` / `make update-to-version`.
 
-Build tasks are delegated to **Bob** (`bob` CLI), which is the underlying build executor called by the Makefile targets.
+Build tasks are delegated to **Bob** (`bob` CLI), which is the underlying build executor called by the Makefile targets. Bob is a pinned devDependency in `package.json`, installed by `make deps` like any other dependency, and run with `npm exec --no -- bob <task>`. Do not install Bob globally, and upgrade it by changing its version in `package.json` (Dependabot does this too).
 
 ### Common Commands
 
@@ -81,9 +83,9 @@ make ci                # Run full CI pipeline
 make all               # Alias for ci
 make clean             # Remove temporary files using bob clean
 make stage             # Create stage directory using mkdir
-make deps              # Install bob globally and run bob dep
-make deps-upgrade      # Upgrade dependencies using bob updep
-make rmdeps            # Remove node_modules and package-lock.json using bob rmdep
+make deps              # Install dependencies, including bob, using npm ci
+make deps-upgrade      # Upgrade dependencies and refresh package-lock.json using bob updep
+make rmdeps            # Remove node_modules using bob rmdep
 make style             # Check/format code using Prettier (bob style)
 make lint              # Run static analysis using ESLint (bob lint)
 make test              # Run unit tests using Mocha (bob test)
@@ -901,7 +903,7 @@ This repository defines the following workflows under `.github/workflows/`:
 
 - **Release Patch** (`release-patch-workflow.yaml`): Trigger: Manual `workflow_dispatch`. Purpose: Creates a patch release via `cliffano/release-action` (`release_type: patch`).
 
-- **Upgrade Deps** (`upgrade-deps-workflow.yaml`): Trigger: Manual `workflow_dispatch`. Purpose: Upgrades dependencies using `bob updep build`, commits dependency updates, and pushes changes back to the current branch.
+- **Upgrade Deps** (`upgrade-deps-workflow.yaml`): Trigger: Manual `workflow_dispatch`. Purpose: Upgrades dependencies and refreshes `package-lock.json` using `bob updep build`, commits dependency updates, and pushes changes back to the current branch.
 
 ### Required Status Check
 
@@ -918,6 +920,7 @@ Follow these conventions when adding or changing workflows:
 - **GitHub-specific logic goes in workflows, generic logic goes in Makefile targets.** For example, `npm pack` and `npm publish` live in the `make publish` target, while creating a GitHub Release lives in the Publish workflow. Workflows should call Makefile targets rather than duplicate build commands.
 - **Least-privilege permissions.** Set `permissions: contents: read` at the top level of every workflow, and grant write permissions (e.g. `contents: write`, `id-token: write`) only on the jobs that need them. Avoid giving write permissions to jobs that install or run third-party dependencies.
 - **Pin actions to commit SHAs.** Reference every action by its full commit SHA with the version as a comment, e.g. `actions/checkout@<sha> # v7.0.1`. Dependabot understands this format and keeps both the SHA and the comment up to date. The only exception is `slsa-framework/slsa-github-generator`, which must be referenced by version tag because it rejects commit SHA references.
+- **Install dependencies with `npm ci`.** Workflow steps must install from the lockfile with `npm ci` and run tools such as Bob with `npm exec --no -- <tool>`. The OpenSSF Scorecard Pinned-Dependencies check counts every `npm install` in a workflow, including `npm install -g <pkg>@<version>`, as an unpinned dependency.
 - **Keep the Publish workflow detectable.** The OpenSSF Scorecard Packaging check looks for an `actions/setup-node` step with `registry-url: https://registry.npmjs.org` and a `run` step whose text matches `npm.*publish`. The publish step calls `make publish`, so keep the shell comment mentioning `npm publish` in that `run` step.
 - **Runners.** Use `ubuntu-slim` for lightweight jobs (e.g. status checks, releases) and the full Ubuntu runner for builds. Custom runner labels are declared in `.github/actionlint.yaml` so that actionlint does not flag them.
 
@@ -938,6 +941,7 @@ This project follows practices measured by the [OpenSSF Scorecard](https://githu
 | ---------------------------------------------------- | ------------------------------ |
 | Top-level read-only and job-level write permissions  | Token-Permissions              |
 | Actions pinned to commit SHAs                        | Pinned-Dependencies            |
+| `npm ci` (never `npm install`) in workflow steps     | Pinned-Dependencies            |
 | Dependabot configuration                             | Dependency-Update-Tool         |
 | `SECURITY.md` policy                                 | Security-Policy                |
 | CodeQL analysis                                      | SAST                           |

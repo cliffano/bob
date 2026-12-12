@@ -20,7 +20,7 @@ jobs:
         with:
           node-version: '26'
           registry-url: https://registry.npmjs.org
-      - run: npm install
+      - run: npm ci
       - name: Publish package to npm
         run: |
           # make publish runs npm pack, then npm publish of the packed tarball
