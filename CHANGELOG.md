@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Fixed
+- Fix updep lockfile refresh
+- Upgrade Suntory to 1.14.1
+
 ## 5.5.0 - 2026-12-11
 ### Added
 - Add signed artifacts
