@@ -4,7 +4,7 @@
 ################################################################
 
 # Suntory info
-SUNTORY_VERSION = 1.14.0
+SUNTORY_VERSION = 1.14.1
 
 UPDATE_GH_ID = cliffano
 UPDATE_MAKEFILE = suntory
@@ -108,7 +108,7 @@ install: package
 	npm link .
 
 uninstall:
-	npm unlink -g
+	npm unlink -g $(PACKAGE_NAME)
 
 reinstall: uninstall install
 

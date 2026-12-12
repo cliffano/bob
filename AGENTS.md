@@ -891,7 +891,7 @@ Use clear, imperative commit messages:
 
 This repository defines the following workflows under `.github/workflows/`:
 
-- **CI** (`ci-workflow.yaml`): Trigger: `push`, `pull_request`, and manual `workflow_dispatch`. Purpose: Runs `make deps` and `make ci` across a Node.js version matrix (usually LTS versions). Coverage is uploaded to Coveralls from the first matrix job only, avoiding the Coveralls closed build error. Generated docs are published to GitHub Pages, except on pull requests. A final `CI` job reports the overall result (see [Required Status Check](#required-status-check)).
+- **CI** (`ci-workflow.yaml`): Trigger: `push`, `pull_request`, and manual `workflow_dispatch`. Purpose: Runs `make deps` and `make ci` across a Node.js version matrix (usually LTS versions). Coverage is uploaded to Coveralls from the first matrix job only, avoiding the Coveralls closed build error. Generated docs are published to GitHub Pages from the first matrix job only, except on pull requests, avoiding concurrent gh-pages pushes. A final `CI` job reports the overall result (see [Required Status Check](#required-status-check)).
 
 - **CodeQL** (`codeql-analysis.yml`): Trigger: `push` to `main`, `pull_request` targeting `main`, and weekly scheduled run (`cron`). Purpose: Performs GitHub CodeQL static security analysis for JavaScript and uploads code scanning results.
 

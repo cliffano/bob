@@ -6,6 +6,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Fixed
+- Fix updep lockfile refresh
+- Upgrade Suntory to 1.14.1
+
 ## 5.5.0 - 2026-12-11
 ### Added
 - Add signed artifacts
@@ -19,6 +23,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Support local installation as a devDependency by resolving dependency paths from Node.js module lookup paths, instead of assuming they are nested under Bob's installation directory
 
 ### Changed
+- Refresh package-lock.json after upgrading dependencies in updep task, keeping it in sync with package.json for npm ci
 - Upgrade Suntory to 1.13.0
 - Upgrade workflow runner to Ubuntu 26.04
 - Replace Copilot instructions with AGENTS.md

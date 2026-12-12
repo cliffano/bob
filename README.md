@@ -4,11 +4,12 @@
 
 <!-- BEGIN:BADGES -->
 [![Build Status](https://github.com/cliffano/bob/workflows/CI/badge.svg)](https://github.com/cliffano/bob/actions?query=workflow%3ACI)
-[![Dependencies Status](https://img.shields.io/badge/dependencies-npmgraph-blue)](https://npmgraph.js.org/?q=bob#color=outdated)
 [![Code Scanning Status](https://github.com/cliffano/bob/workflows/CodeQL/badge.svg)](https://github.com/cliffano/bob/actions?query=workflow%3ACodeQL)
 [![Coverage Status](https://coveralls.io/repos/github/cliffano/bob/badge.svg?branch=main)](https://coveralls.io/r/cliffano/bob?branch=main)
-[![Security Status](https://snyk.io/test/github/cliffano/bob/badge.svg)](https://snyk.io/test/github/cliffano/bob)
+[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/cliffano/bob/badge)](https://scorecard.dev/viewer/?uri=github.com/cliffano/bob)
 [![Published Version](https://img.shields.io/npm/v/bob.svg)](https://www.npmjs.com/package/bob)
+[![Dependencies Status](https://img.shields.io/badge/dependencies-npmgraph-blue)](https://npmgraph.js.org/?q=bob#color=outdated)
+[![Security Status](https://snyk.io/test/github/cliffano/bob/badge.svg)](https://snyk.io/test/github/cliffano/bob)
 <!-- END:BADGES -->
 
 # Bob
@@ -78,7 +79,7 @@ In alphabetical order.
 | test | Execute unit test files in test/ directory | [mocha](https://mochajs.org/) | [npm](http://www.npmjs.org) |
 | test-acceptance | Execute acceptance test files in test-acceptance/ directory | [mocha](https://mochajs.org/) | [cucumber](http://github.com/cucumber/cucumber-js) |
 | test-integration | Execute integration test files in test-integration/ directory | [mocha](https://mochajs.org/) | [cmdt](http://github.com/cliffano/cmdt) |
-| updep | Upgrade all dependencies to latest version | [pkjutil](http://github.com/cliffano/pkjutil) | - |
+| updep | Upgrade all dependencies to latest version, then refresh package-lock.json to match | [pkjutil](http://github.com/cliffano/pkjutil) + [npm](http://www.npmjs.org) | - |
 
 ## Config
 

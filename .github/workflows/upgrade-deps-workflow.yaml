@@ -15,7 +15,9 @@ jobs:
           node-version: '26'
       - run: npm ci
       - run: npm exec --no -- bob updep build
-      - uses: cliffano/save-changes-action@422c9bac1b95ead2b5739382d7f6d18bc53aefa3 # v2.0.0
+      - uses: cliffano/save-changes-action@6544a7118505e9b97c5b0d4a811a6f2a31f2a12e # v2.1.0
         with:
           message: "Upgrade dependencies to latest"
+          branch: 'upgrade-deps/${{ github.run_id }}'
+          create_pull_request: 'true'
           github_token: ${{ secrets.STUDIO_GITHUB_TOKEN }}
