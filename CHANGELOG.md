@@ -6,6 +6,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+## 5.5.1 - 2026-12-12
 ### Fixed
 - Fix updep lockfile refresh
 - Upgrade Suntory to 1.14.1
