@@ -9,7 +9,7 @@ npm warn EBADENGINE   required: { node: "'>= 4.0.0'" },
 npm warn EBADENGINE   current: { node: 'v22.23.5', npm: '10.9.9' }
 npm warn EBADENGINE }
 
-changed 1 package, and audited 735 packages in 781ms
+changed 1 package, and audited 735 packages in 1s
 
 118 packages are looking for funding
   run `npm fund` for details
