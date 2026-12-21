@@ -6,6 +6,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+- BREAKING: Replace plato with eslint as the complexity task type, warning on functions with cyclomatic complexity over 10 or nesting depth over 4. Plato's parser could not read ES2019+ syntax, such as import.meta and catch without a binding, so it skipped those files while still passing. Projects with "complexity": { "type": "plato" } in .bob.json must change it to "eslint" or remove the type
+- Pass a clear error to callback when .bob.json sets a task type that Bob does not define
+
+### Removed
+- BREAKING: Remove plato complexity task type and dependency
+
 ## 5.5.1 - 2026-12-12
 ### Fixed
 - Fix updep lockfile refresh

@@ -65,7 +65,7 @@ In alphabetical order.
 | Task | Description | Default Type | Alternative Type(s) |
 | --- | --- | --- | --- |
 | clean | Delete .bob directory | [rimraf](https://github.com/isaacs/rimraf) | - |
-| complexity | Run code complexity checker against *.js files in lib/ directory | [plato](http://github.com/jsoverson/plato) | - |
+| complexity | Warn on functions in lib/ directory with cyclomatic complexity over 10 or nesting depth over 4 | [eslint](https://eslint.org) | - |
 | coverage | Check code coverage | [c8](https://github.com/bcoe/c8) | - |
 | dep | Install dependencies specified in package.json | npm | - |
 | depgraph | Generate module dependencies graph | [madge](http://github.com/pahen/node-madge) | - |
@@ -135,7 +135,7 @@ bob clean lint test coverage
 <!-- BEGIN:BUILD_REPORTS -->
 Build reports:
 
-* [Code complexity report](https://cliffano.github.io/bob/complexity/plato/index.html)
+* [Code complexity report](https://cliffano.github.io/bob/complexity/eslint.txt)
 * [Unit tests report](https://cliffano.github.io/bob/test/mocha.txt)
 * [Test coverage report](https://cliffano.github.io/bob/coverage/c8/index.html)
 * [Integration tests report](https://cliffano.github.io/bob/test-integration/cmdt.txt)

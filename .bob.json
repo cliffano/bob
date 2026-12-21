@@ -7,7 +7,7 @@
     "type": "prettier"
   },
   "complexity": {
-    "type": "plato"
+    "type": "eslint"
   },
   "test": {
     "type": "mocha"

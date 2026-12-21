@@ -178,6 +178,34 @@ describe("testbob - commands", function () {
     });
   });
 
+  it("should pass error to callback when app config sets a type that does not exist", function () {
+    const bob = new Bob({ bobMode: "robot" });
+    const taskNames = ["lint", "complexity"];
+    const settings = {
+      appConfig: { complexity: { type: "plato" } },
+      bobTasks: {
+        lint: {
+          default: "eslint",
+          types: { eslint: { bin: "eslint", args: "lib/" } },
+        },
+        complexity: {
+          default: "eslint",
+          types: { eslint: { bin: "eslint", args: "lib" } },
+        },
+      },
+    };
+    let called = 0;
+    bob._commands(taskNames, settings, function (err, results) {
+      called += 1;
+      referee.assert.equals(
+        err.message,
+        "Unknown type plato for task complexity, available types: eslint",
+      );
+      referee.assert.isUndefined(results);
+    });
+    referee.assert.equals(called, 1);
+  });
+
   it("should skip null command parts when constructing commands", function () {
     const bob = new Bob({ bobMode: "robot" });
     const taskNames = ["lint"];
