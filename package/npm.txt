@@ -1,0 +1,42 @@
+npm notice
+npm notice 📦  bob@5.5.2-pre.0
+npm notice Tarball Contents
+npm notice 1.1kB LICENSE
+npm notice 5.6kB README.md
+npm notice 70B bin/bob.js
+npm notice 1.4kB conf/commands.json
+npm notice 38B conf/jsdoc.json
+npm notice 151B conf/tasks/clean.json
+npm notice 231B conf/tasks/complexity.json
+npm notice 354B conf/tasks/coverage.json
+npm notice 121B conf/tasks/dep.json
+npm notice 185B conf/tasks/depgraph.json
+npm notice 297B conf/tasks/doc.json
+npm notice 230B conf/tasks/lint.json
+npm notice 151B conf/tasks/package.json
+npm notice 121B conf/tasks/publish.json
+npm notice 159B conf/tasks/rmdep.json
+npm notice 353B conf/tasks/site.json
+npm notice 171B conf/tasks/style.json
+npm notice 484B conf/tasks/test-acceptance.json
+npm notice 440B conf/tasks/test-integration.json
+npm notice 339B conf/tasks/test.json
+npm notice 429B conf/tasks/updep.json
+npm notice 6.6kB lib/bob.js
+npm notice 2.8kB lib/cli.js
+npm notice 1.9kB lib/config.js
+npm notice 3.2kB lib/resolver.js
+npm notice 2.3kB lib/runner.js
+npm notice 1.7kB lib/task.js
+npm notice 1.5kB package.json
+npm notice Tarball Details
+npm notice name: bob
+npm notice version: 5.5.2-pre.0
+npm notice filename: bob-5.5.2-pre.0.tgz
+npm notice package size: 10.3 kB
+npm notice unpacked size: 32.4 kB
+npm notice shasum: f52b8298b8f1c59958d6821bc64ac41b5df28549
+npm notice integrity: sha512-1+DrzIUC4xn5q[...]VKc6QD29PdzIg==
+npm notice total files: 28
+npm notice
+bob-5.5.2-pre.0.tgz

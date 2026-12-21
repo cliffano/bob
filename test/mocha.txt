@@ -1,6 +1,3 @@
-(node:3218) [DEP0151] DeprecationWarning: Package /home/runner/work/bob/bob/node_modules/jazz/ has a "main" field set to "./lib/jazz", excluding the full filename and extension to the resolved file at "lib/jazz.js", imported from /home/runner/work/bob/bob/lib/bob.js.
- Automatic extension resolution of the "main" field is deprecated for ES modules.
-(Use `node --trace-deprecation ...` to show where the warning was created)
 
 [0m[0m
 [0m  bob - _taskTypeNames[0m
@@ -30,13 +27,14 @@
   [32m  [32m✔[39m[0m[90m should keep multiple default task types from bob tasks in order[0m
 
 [0m  testbob - updep task[0m
-  [32m  [32m✔[39m[0m[90m should upgrade dependencies then refresh the lockfile[0m
+  [32m  [32m✔[39m[0m[90m should upgrade dependencies, refresh the lockfile, then update transitive dependencies[0m
 
 [0m  testbob - commands with local installation[0m
   [32m  [32m✔[39m[0m[90m should resolve hoisted dependency bin when bob is installed locally[0m
 
 [0m  testcli - exec[0m
   [32m  [32m✔[39m[0m[90m should contain commands with actions[0m
+  [32m  [32m✔[39m[0m[90m should pass quiet option to Bob when --quiet is set[0m
   [32m  [32m✔[39m[0m[90m should log error message when an error occured and there is no error code[0m
   [32m  [32m✔[39m[0m[90m should log failure message when an error occured with exit code[0m
 
@@ -88,5 +86,5 @@ somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0
   [32m  [32m✔[39m[0m[90m should pass results to callback when all task files exist[0m
 
 
-[92m [0m[32m 53 passing[0m[90m (153ms)[0m
+[92m [0m[32m 54 passing[0m[90m (182ms)[0m
 
