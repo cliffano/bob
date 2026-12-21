@@ -13,9 +13,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Replace colors with Node.js built-in util.styleText for coloured output
 - Replace deprecated and vulnerable tar.gz with npm pack as the package task type
 - Replace deprecated buildbranch with gh-pages as the site task alternative type
+- Replace unmaintained minami with clean-jsdoc-theme as the doc task template
 
 ### Removed
 - Remove buildbranch site task type and dependency
+- Remove minami and unused @haixing_hu/jsdoc-minami dependencies
 - Remove plato complexity task type and dependency
 - Remove colors dependency
 - Remove tar.gz dependency, and the unused conf/package-exclude file

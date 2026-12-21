@@ -3,7 +3,7 @@
   "types": {
     "jsdoc": {
       "bin": "{bob}/node_modules/jsdoc/jsdoc.js",
-      "opts": "--destination .bob/doc/jsdoc/ --template {bob}/node_modules/minami --recurse",
+      "opts": "--configure {bob}/conf/jsdoc.json --readme README.md --destination .bob/doc/jsdoc/ --template {bob}/node_modules/clean-jsdoc-theme/dist --recurse",
       "args": "lib"
     }
   }

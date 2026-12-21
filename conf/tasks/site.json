@@ -8,7 +8,7 @@
     },
     "gh-pages": {
       "bin": "{bob}/node_modules/.bin/gh-pages",
-      "opts": "--dist .bob --branch gh-pages --dotfiles --no-history",
+      "opts": "--dist .bob --branch gh-pages --dotfiles --nojekyll --no-history",
       "args": ""
     }
   }
