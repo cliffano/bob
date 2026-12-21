@@ -25,7 +25,7 @@
       "desc": "Lint *.js files in lib/ and test/ directories"
     },
     "package": {
-      "desc": "Create an artifact file in .bob/artifact/ directory"
+      "desc": "Create a package tarball in .bob/package/ directory using npm pack"
     },
     "publish": {
       "desc": "Publish artifact file to a repository"

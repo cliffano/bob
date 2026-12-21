@@ -7,14 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 ### Changed
-- BREAKING: Replace plato with eslint as the complexity task type, warning on functions with cyclomatic complexity over 10 or nesting depth over 4. Plato's parser could not read ES2019+ syntax, such as import.meta and catch without a binding, so it skipped those files while still passing. Projects with "complexity": { "type": "plato" } in .bob.json must change it to "eslint" or remove the type
+- Replace plato with eslint as the complexity task type
 - Pass a clear error to callback when .bob.json sets a task type that Bob does not define
 - Upgrade dependencies to latest: bagofcli 4, c8 12, mocha 12, pkjutil 3, fast-check 5, and minor updates to eslint, jazz, prettier, rimraf, sinon
 - Replace colors with Node.js built-in util.styleText for coloured output
+- Replace deprecated and vulnerable tar.gz with npm pack as the package task type
 
 ### Removed
-- BREAKING: Remove plato complexity task type and dependency
+- Remove plato complexity task type and dependency
 - Remove colors dependency
+- Remove tar.gz dependency, and the unused conf/package-exclude file
+- Remove .npmignore in favour of a files allowlist in package.json, which also stops the stage/ directory from being published
 
 ### Fixed
 - Fix updep, rmdep, and depgraph tasks pointing to bin files that no longer exist in pkjutil 3, rimraf 6, and madge 8, by resolving each package's declared bin instead

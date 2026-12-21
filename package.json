@@ -19,6 +19,11 @@
   "bin": {
     "bob": "bin/bob.js"
   },
+  "files": [
+    "bin/",
+    "conf/",
+    "lib/"
+  ],
   "preferGlobal": true,
   "repository": {
     "type": "git",
@@ -49,8 +54,7 @@
     "mocha": "^12.0.3",
     "pkjutil": "^3.3.0",
     "prettier": "^3.10.3",
-    "rimraf": "^6.1.6",
-    "tar.gz": "^1.0.7"
+    "rimraf": "^6.1.6"
   },
   "devDependencies": {
     "@sinonjs/referee": "^11.0.2",

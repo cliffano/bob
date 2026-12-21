@@ -71,7 +71,7 @@ In alphabetical order.
 | depgraph | Generate module dependencies graph | [madge](http://github.com/pahen/node-madge) | - |
 | doc | Generate code documentation | [jsdoc](http://github.com/jsdoc3/jsdoc) | - |
 | lint | Lint *.js files in lib/ and test/ directories | [eslint](https://eslint.org) | - |
-| package | Create an artifact file in .bob/artifact/ directory | [tar.gz](https://github.com/cranic/node-tar.gz) | - |
+| package | Create a package tarball, containing the files that npm would publish, in .bob/package/ directory | [npm](https://docs.npmjs.com/cli/commands/npm-pack) | - |
 | publish | Publish artifact file to a repository | [npm](http://www.npmjs.org) | - |
 | rmdep | Remove node_modules directory. | [rimraf](https://github.com/isaacs/rimraf) | - |
 | site | Generate web site. | [ae86](https://github.com/cliffano/ae86) | [buildbranch](https://github.com/nfroidure/buildbranch) |
