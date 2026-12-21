@@ -1,7 +1,7 @@
 "use strict";
 import fs from "fs";
 
-import fc from "fast-check";
+import * as fc from "fast-check";
 import referee from "@sinonjs/referee";
 import sinon from "sinon";
 

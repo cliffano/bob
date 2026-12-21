@@ -4,6 +4,7 @@ import child from "child_process";
 import fs from "fs";
 import { mkdirp } from "mkdirp";
 import sinon from "sinon";
+import util from "util";
 import runner from "../lib/runner.js";
 import referee from "@sinonjs/referee";
 
@@ -59,7 +60,7 @@ describe("testrunner - exec", function () {
 
     this.mockConsole
       .expects("log")
-      .withExactArgs("%s | %s", "lint".cyan, "somecommand");
+      .withExactArgs("%s | %s", util.styleText("cyan", "lint"), "somecommand");
     this.mockChild
       .expects("exec")
       .withExactArgs("somecommand", opts, cb)
@@ -102,7 +103,7 @@ describe("testrunner - exec", function () {
 
     this.mockConsole
       .expects("log")
-      .withExactArgs("%s | %s", "lint".cyan, "somecommand");
+      .withExactArgs("%s | %s", util.styleText("cyan", "lint"), "somecommand");
     this.mockChild
       .expects("exec")
       .withExactArgs("somecommand", opts, cb)
@@ -166,7 +167,7 @@ describe("testrunner - execSeries", function () {
     };
     this.mockConsole
       .expects("log")
-      .withExactArgs("%s | %s", "test".cyan, "somecommand");
+      .withExactArgs("%s | %s", util.styleText("cyan", "test"), "somecommand");
     this.mockChild
       .expects("exec")
       .withArgs("somecommand", sinon.match.object, sinon.match.func)
@@ -204,7 +205,7 @@ describe("testrunner - execSeries", function () {
     this.mockMkdirp.expects("sync").withExactArgs("somedir/.bob/test");
     this.mockConsole
       .expects("log")
-      .withExactArgs("%s | %s", "test".cyan, "somecommand");
+      .withExactArgs("%s | %s", util.styleText("cyan", "test"), "somecommand");
     this.mockChild
       .expects("exec")
       .withArgs("somecommand", opts, sinon.match.func)
@@ -241,7 +242,7 @@ describe("testrunner - execSeries", function () {
     };
     this.mockConsole
       .expects("log")
-      .withExactArgs("%s | %s", "clean".cyan, "somecommand");
+      .withExactArgs("%s | %s", util.styleText("cyan", "clean"), "somecommand");
     this.mockChild
       .expects("exec")
       .withArgs("somecommand", sinon.match.object, sinon.match.func)

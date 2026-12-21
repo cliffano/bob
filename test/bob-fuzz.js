@@ -1,5 +1,5 @@
 "use strict";
-import fc from "fast-check";
+import * as fc from "fast-check";
 import referee from "@sinonjs/referee";
 
 import Bob from "../lib/bob.js";

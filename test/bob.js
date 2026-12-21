@@ -290,7 +290,7 @@ describe("testbob - updep task", function () {
       });
       referee.assert.match(
         commands[0].exec,
-        /pkjutil --file \/someappdir\/package\.json upgrade-dependencies$/,
+        /\/node_modules\/pkjutil\/bin\/pkjutil\.js --file \/someappdir\/package\.json upgrade-dependencies$/,
       );
       referee.assert.equals(commands[1].meta, { task: "updep", type: "npm" });
       referee.assert.equals(
