@@ -6,9 +6,9 @@
       "postOpts": "--out-dir {app}/.bob/site/ae86/",
       "args": "gen"
     },
-    "buildbranch": {
-      "bin": "{bob}/node_modules/.bin/buildbranch",
-      "opts": "gh-pages .bob",
+    "gh-pages": {
+      "bin": "{bob}/node_modules/.bin/gh-pages",
+      "opts": "--dist .bob --branch gh-pages --dotfiles --no-history",
       "args": ""
     }
   }

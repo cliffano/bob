@@ -74,7 +74,7 @@ In alphabetical order.
 | package | Create a package tarball, containing the files that npm would publish, in .bob/package/ directory | [npm](https://docs.npmjs.com/cli/commands/npm-pack) | - |
 | publish | Publish artifact file to a repository | [npm](http://www.npmjs.org) | - |
 | rmdep | Remove node_modules directory. | [rimraf](https://github.com/isaacs/rimraf) | - |
-| site | Generate web site. | [ae86](https://github.com/cliffano/ae86) | [buildbranch](https://github.com/nfroidure/buildbranch) |
+| site | Generate web site, or publish .bob directory to gh-pages branch | [ae86](https://github.com/cliffano/ae86) | [gh-pages](https://github.com/tschaub/gh-pages) |
 | style | Style the code | [prettier](https://prettier.io) | - |
 | test | Execute unit test files in test/ directory | [mocha](https://mochajs.org/) | [npm](http://www.npmjs.org) |
 | test-acceptance | Execute acceptance test files in test-acceptance/ directory | [mocha](https://mochajs.org/) | [cucumber](http://github.com/cucumber/cucumber-js) |
