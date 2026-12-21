@@ -25,6 +25,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Fixed
 - Fix updep, rmdep, and depgraph tasks pointing to bin files that no longer exist in pkjutil 3, rimraf 6, and madge 8, by resolving each package's declared bin instead
+- Fix updep leaving outdated transitive dependencies in package-lock.json, by running npm update after refreshing the lockfile
 
 ## 5.5.1 - 2026-12-12
 ### Fixed

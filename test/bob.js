@@ -270,7 +270,7 @@ describe("testbob - taskTypeNames", function () {
 });
 
 describe("testbob - updep task", function () {
-  it("should upgrade dependencies then refresh the lockfile", function (done) {
+  it("should upgrade dependencies, refresh the lockfile, then update transitive dependencies", function (done) {
     const bobDir = p.resolve(p.dirname(fileURLToPath(import.meta.url)), "..");
     const settings = {
       appConfig: {},
@@ -283,7 +283,7 @@ describe("testbob - updep task", function () {
     const bob = new Bob({ appDir: "/someappdir", bobDir: bobDir });
     bob._commands(["updep"], settings, function (err, commands) {
       referee.assert.isNull(err);
-      referee.assert.equals(commands.length, 2);
+      referee.assert.equals(commands.length, 3);
       referee.assert.equals(commands[0].meta, {
         task: "updep",
         type: "pkjutil",
@@ -297,6 +297,11 @@ describe("testbob - updep task", function () {
         commands[1].exec,
         "npm install --package-lock-only",
       );
+      referee.assert.equals(commands[2].meta, {
+        task: "updep",
+        type: "npm-update",
+      });
+      referee.assert.equals(commands[2].exec, "npm update --package-lock-only");
       done();
     });
   });
