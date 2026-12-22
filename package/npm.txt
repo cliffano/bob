@@ -1,5 +1,5 @@
 npm notice
-npm notice 📦  bob@5.5.2-pre.0
+npm notice 📦  bob@6.0.1-pre.0
 npm notice Tarball Contents
 npm notice 1.1kB LICENSE
 npm notice 5.6kB README.md
@@ -31,12 +31,12 @@ npm notice 1.7kB lib/task.js
 npm notice 1.5kB package.json
 npm notice Tarball Details
 npm notice name: bob
-npm notice version: 5.5.2-pre.0
-npm notice filename: bob-5.5.2-pre.0.tgz
+npm notice version: 6.0.1-pre.0
+npm notice filename: bob-6.0.1-pre.0.tgz
 npm notice package size: 10.3 kB
 npm notice unpacked size: 32.4 kB
-npm notice shasum: f52b8298b8f1c59958d6821bc64ac41b5df28549
-npm notice integrity: sha512-1+DrzIUC4xn5q[...]VKc6QD29PdzIg==
+npm notice shasum: 03a1144450412d797265decf0089289d9848e1d5
+npm notice integrity: sha512-tfVuJBvOgb95R[...]zlkjfm2KjQvvw==
 npm notice total files: 28
 npm notice
-bob-5.5.2-pre.0.tgz
+bob-6.0.1-pre.0.tgz
