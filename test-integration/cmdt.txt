@@ -1,4 +1,4 @@
-Using directory: .bob/test-integration/cmdt-1797902820106-3592
+Using directory: .bob/test-integration/cmdt-1797910668317-3050
 
 test-integration/commands.yml .........
 9 tests, 9 successes, 0 failure

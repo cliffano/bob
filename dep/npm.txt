@@ -1,10 +1,5 @@
-npm warn EBADENGINE Unsupported engine {
-npm warn EBADENGINE   package: 'bob@6.0.1-pre.0',
-npm warn EBADENGINE   required: { node: "'>= 22.0.0'" },
-npm warn EBADENGINE   current: { node: 'v22.24.0', npm: '10.9.9' }
-npm warn EBADENGINE }
 
-changed 1 package, and audited 700 packages in 1s
+changed 1 package, and audited 700 packages in 618ms
 
 284 packages are looking for funding
   run `npm fund` for details

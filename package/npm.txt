@@ -35,8 +35,8 @@ npm notice version: 6.0.1-pre.0
 npm notice filename: bob-6.0.1-pre.0.tgz
 npm notice package size: 10.3 kB
 npm notice unpacked size: 32.4 kB
-npm notice shasum: 03a1144450412d797265decf0089289d9848e1d5
-npm notice integrity: sha512-tfVuJBvOgb95R[...]zlkjfm2KjQvvw==
+npm notice shasum: 5fe207e86523b465936274d584894f3107bafbaa
+npm notice integrity: sha512-PHQ7vaCWZYT6o[...]qM9/tWbu19D/A==
 npm notice total files: 28
 npm notice
 bob-6.0.1-pre.0.tgz
