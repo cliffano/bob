@@ -4,8 +4,7 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## Unreleased
-
+## 6.0.0 - 2026-12-22
 ### Changed
 - Replace plato with eslint as the complexity task type
 - Pass a clear error to callback when .bob.json sets a task type that Bob does not define
