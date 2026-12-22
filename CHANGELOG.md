@@ -6,6 +6,27 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+- Replace plato with eslint as the complexity task type
+- Pass a clear error to callback when .bob.json sets a task type that Bob does not define
+- Upgrade dependencies to latest: bagofcli 4, c8 12, mocha 12, pkjutil 3, fast-check 5, and minor updates to eslint, jazz, prettier, rimraf, sinon
+- Replace colors with Node.js built-in util.styleText for coloured output
+- Replace deprecated and vulnerable tar.gz with npm pack as the package task type
+- Replace deprecated buildbranch with gh-pages as the site task alternative type
+- Replace unmaintained minami with clean-jsdoc-theme as the doc task template
+
+### Removed
+- Remove buildbranch site task type and dependency
+- Remove minami and unused @haixing_hu/jsdoc-minami dependencies
+- Remove plato complexity task type and dependency
+- Remove colors dependency
+- Remove tar.gz dependency, and the unused conf/package-exclude file
+- Remove .npmignore in favour of a files allowlist in package.json, which also stops the stage/ directory from being published
+
+### Fixed
+- Fix updep, rmdep, and depgraph tasks pointing to bin files that no longer exist in pkjutil 3, rimraf 6, and madge 8, by resolving each package's declared bin instead
+- Fix updep leaving outdated transitive dependencies in package-lock.json, by running npm update after refreshing the lockfile
+
 ## 5.5.1 - 2026-12-12
 ### Fixed
 - Fix updep lockfile refresh

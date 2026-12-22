@@ -1,9 +1,9 @@
 {
-  "default": "plato",
+  "default": "eslint",
   "types": {
-    "plato": {
-      "bin": "{bob}/node_modules/.bin/plato",
-      "opts": "--recurse --dir .bob/complexity/plato",
+    "eslint": {
+      "bin": "{bob}/node_modules/.bin/eslint",
+      "opts": "--no-config-lookup --rule 'complexity: [warn, 10]' --rule 'max-depth: [warn, 4]'",
       "args": "lib"
     }
   }

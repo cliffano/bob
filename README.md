@@ -65,21 +65,21 @@ In alphabetical order.
 | Task | Description | Default Type | Alternative Type(s) |
 | --- | --- | --- | --- |
 | clean | Delete .bob directory | [rimraf](https://github.com/isaacs/rimraf) | - |
-| complexity | Run code complexity checker against *.js files in lib/ directory | [plato](http://github.com/jsoverson/plato) | - |
+| complexity | Warn on functions in lib/ directory with cyclomatic complexity over 10 or nesting depth over 4 | [eslint](https://eslint.org) | - |
 | coverage | Check code coverage | [c8](https://github.com/bcoe/c8) | - |
 | dep | Install dependencies specified in package.json | npm | - |
 | depgraph | Generate module dependencies graph | [madge](http://github.com/pahen/node-madge) | - |
 | doc | Generate code documentation | [jsdoc](http://github.com/jsdoc3/jsdoc) | - |
 | lint | Lint *.js files in lib/ and test/ directories | [eslint](https://eslint.org) | - |
-| package | Create an artifact file in .bob/artifact/ directory | [tar.gz](https://github.com/cranic/node-tar.gz) | - |
+| package | Create a package tarball, containing the files that npm would publish, in .bob/package/ directory | [npm](https://docs.npmjs.com/cli/commands/npm-pack) | - |
 | publish | Publish artifact file to a repository | [npm](http://www.npmjs.org) | - |
 | rmdep | Remove node_modules directory. | [rimraf](https://github.com/isaacs/rimraf) | - |
-| site | Generate web site. | [ae86](https://github.com/cliffano/ae86) | [buildbranch](https://github.com/nfroidure/buildbranch) |
+| site | Generate web site, or publish .bob directory to gh-pages branch | [ae86](https://github.com/cliffano/ae86) | [gh-pages](https://github.com/tschaub/gh-pages) |
 | style | Style the code | [prettier](https://prettier.io) | - |
 | test | Execute unit test files in test/ directory | [mocha](https://mochajs.org/) | [npm](http://www.npmjs.org) |
 | test-acceptance | Execute acceptance test files in test-acceptance/ directory | [mocha](https://mochajs.org/) | [cucumber](http://github.com/cucumber/cucumber-js) |
 | test-integration | Execute integration test files in test-integration/ directory | [mocha](https://mochajs.org/) | [cmdt](http://github.com/cliffano/cmdt) |
-| updep | Upgrade all dependencies to latest version, then refresh package-lock.json to match | [pkjutil](http://github.com/cliffano/pkjutil) + [npm](http://www.npmjs.org) | - |
+| updep | Upgrade all dependencies to latest version, then refresh package-lock.json to match, including transitive dependencies | [pkjutil](http://github.com/cliffano/pkjutil) + [npm](http://www.npmjs.org) | - |
 
 ## Config
 
@@ -135,7 +135,7 @@ bob clean lint test coverage
 <!-- BEGIN:BUILD_REPORTS -->
 Build reports:
 
-* [Code complexity report](https://cliffano.github.io/bob/complexity/plato/index.html)
+* [Code complexity report](https://cliffano.github.io/bob/complexity/eslint.txt)
 * [Unit tests report](https://cliffano.github.io/bob/test/mocha.txt)
 * [Test coverage report](https://cliffano.github.io/bob/coverage/c8/index.html)
 * [Integration tests report](https://cliffano.github.io/bob/test-integration/cmdt.txt)

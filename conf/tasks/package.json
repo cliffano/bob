@@ -1,10 +1,10 @@
 {
-  "default": "tar.gz",
+  "default": "npm",
   "types": {
-    "tar.gz": {
-      "bin": "{bob}/node_modules/tar.gz/bin/targz",
-      "opts": "-c {app}",
-      "args": ".bob/artifact/{name}-{version}.tar.gz"
+    "npm": {
+      "bin": "npm",
+      "opts": "pack",
+      "args": "--pack-destination .bob/package/"
     }
   }
 }

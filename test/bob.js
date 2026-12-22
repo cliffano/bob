@@ -178,6 +178,34 @@ describe("testbob - commands", function () {
     });
   });
 
+  it("should pass error to callback when app config sets a type that does not exist", function () {
+    const bob = new Bob({ bobMode: "robot" });
+    const taskNames = ["lint", "complexity"];
+    const settings = {
+      appConfig: { complexity: { type: "plato" } },
+      bobTasks: {
+        lint: {
+          default: "eslint",
+          types: { eslint: { bin: "eslint", args: "lib/" } },
+        },
+        complexity: {
+          default: "eslint",
+          types: { eslint: { bin: "eslint", args: "lib" } },
+        },
+      },
+    };
+    let called = 0;
+    bob._commands(taskNames, settings, function (err, results) {
+      called += 1;
+      referee.assert.equals(
+        err.message,
+        "Unknown type plato for task complexity, available types: eslint",
+      );
+      referee.assert.isUndefined(results);
+    });
+    referee.assert.equals(called, 1);
+  });
+
   it("should skip null command parts when constructing commands", function () {
     const bob = new Bob({ bobMode: "robot" });
     const taskNames = ["lint"];
@@ -242,7 +270,7 @@ describe("testbob - taskTypeNames", function () {
 });
 
 describe("testbob - updep task", function () {
-  it("should upgrade dependencies then refresh the lockfile", function (done) {
+  it("should upgrade dependencies, refresh the lockfile, then update transitive dependencies", function (done) {
     const bobDir = p.resolve(p.dirname(fileURLToPath(import.meta.url)), "..");
     const settings = {
       appConfig: {},
@@ -255,20 +283,25 @@ describe("testbob - updep task", function () {
     const bob = new Bob({ appDir: "/someappdir", bobDir: bobDir });
     bob._commands(["updep"], settings, function (err, commands) {
       referee.assert.isNull(err);
-      referee.assert.equals(commands.length, 2);
+      referee.assert.equals(commands.length, 3);
       referee.assert.equals(commands[0].meta, {
         task: "updep",
         type: "pkjutil",
       });
       referee.assert.match(
         commands[0].exec,
-        /pkjutil --file \/someappdir\/package\.json upgrade-dependencies$/,
+        /\/node_modules\/pkjutil\/bin\/pkjutil\.js --file \/someappdir\/package\.json upgrade-dependencies$/,
       );
       referee.assert.equals(commands[1].meta, { task: "updep", type: "npm" });
       referee.assert.equals(
         commands[1].exec,
         "npm install --package-lock-only",
       );
+      referee.assert.equals(commands[2].meta, {
+        task: "updep",
+        type: "npm-update",
+      });
+      referee.assert.equals(commands[2].exec, "npm update --package-lock-only");
       done();
     });
   });

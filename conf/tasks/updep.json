@@ -1,8 +1,8 @@
 {
-  "default": ["pkjutil", "npm"],
+  "default": ["pkjutil", "npm", "npm-update"],
   "types": {
     "pkjutil": {
-      "bin": "{bob}/node_modules/pkjutil/bin/pkjutil",
+      "bin": "{bob}/node_modules/.bin/pkjutil",
       "opts": "--file {app}/package.json",
       "args": "upgrade-dependencies"
     },
@@ -10,6 +10,11 @@
       "bin": "npm",
       "opts": "",
       "args": "install --package-lock-only"
+    },
+    "npm-update": {
+      "bin": "npm",
+      "opts": "",
+      "args": "update --package-lock-only"
     }
   }
 }
