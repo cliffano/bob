@@ -2,10 +2,10 @@ test | /home/runner/work/bob/bob/node_modules/mocha/bin/mocha.js --colors --repo
 
 [0m[0m
 [0m  bob - _taskTypeNames[0m
-  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m[33m (41ms)[0m
+  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m[33m (43ms)[0m
 
 [0m  bob - _commands[0m
-  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (43ms)[0m
+  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (51ms)[0m
 
 [0m  testbob - build[0m
   [32m  [32m✔[39m[0m[90m should construct commands and pass them to series[0m
@@ -87,7 +87,7 @@ somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0
   [32m  [32m✔[39m[0m[90m should pass results to callback when all task files exist[0m
 
 
-[92m [0m[32m 54 passing[0m[90m (211ms)[0m
+[92m [0m[32m 54 passing[0m[90m (237ms)[0m
 
 SUCCESS | exit code 0
 --------------|---------|----------|---------|---------|-------------------
