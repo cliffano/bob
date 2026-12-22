@@ -4,12 +4,12 @@ npm warn EBADENGINE   required: { node: "'>= 22.0.0'" },
 npm warn EBADENGINE   current: { node: 'v22.24.0', npm: '10.9.9' }
 npm warn EBADENGINE }
 
-changed 1 package, and audited 700 packages in 2s
+changed 1 package, and audited 700 packages in 1s
 
 284 packages are looking for funding
   run `npm fund` for details
 
-13 moderate severity vulnerabilities
+13 vulnerabilities (8 moderate, 5 high)
 
 To address issues that do not require attention, run:
   npm audit fix
