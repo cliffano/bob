@@ -51,7 +51,7 @@
     "madge": "^8.0.0",
     "mkdirp": "^3.0.1",
     "mocha": "^12.0.3",
-    "pkjutil": "^3.3.0",
+    "pkjutil": "^3.4.0",
     "prettier": "^3.10.3",
     "rimraf": "^6.1.6"
   },
@@ -61,11 +61,73 @@
     "sinon": "^22.1.0"
   },
   "overrides": {
-    "yargs": "^18.0.0"
+    "yargs": "^18.0.0",
+    "cheerio-select@2": {
+      "css-what": "^8.1.0",
+      "domutils": "^4.1.0"
+    },
+    "cheerio@1": {
+      "domutils": "^4.1.0",
+      "parse5": "^8.1.1"
+    },
+    "css-select@5": {
+      "css-what": "^8.1.0",
+      "domutils": "^4.1.0"
+    },
+    "htmlparser2@10": {
+      "domutils": "^4.1.0"
+    },
+    "mocha": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.10"
+    },
+    "parse5-htmlparser2-tree-adapter@7": {
+      "parse5": "^8.1.1"
+    },
+    "parse5-parser-stream@7": {
+      "parse5": "^8.1.1"
+    },
+    "test-exclude@8": {
+      "glob": "^14.0.6",
+      "minimatch": "^11.0.10"
+    }
   },
   "scripts": {},
   "engines": {
     "node": ">= 22.0.0"
   },
-  "license": "MIT"
+  "license": "MIT",
+  "pkjutil": {
+    "managedOverrides": {
+      "cheerio-select@2": [
+        "css-what",
+        "domutils"
+      ],
+      "cheerio@1": [
+        "domutils",
+        "parse5"
+      ],
+      "css-select@5": [
+        "css-what",
+        "domutils"
+      ],
+      "htmlparser2@10": [
+        "domutils"
+      ],
+      "mocha": [
+        "glob",
+        "minimatch"
+      ],
+      "parse5-htmlparser2-tree-adapter@7": [
+        "parse5"
+      ],
+      "parse5-parser-stream@7": [
+        "parse5"
+      ],
+      "test-exclude@8": [
+        "glob",
+        "minimatch"
+      ]
+    }
+  }
 }
