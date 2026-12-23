@@ -85,13 +85,14 @@ make clean             # Remove temporary files using bob clean
 make stage             # Create stage directory using mkdir
 make deps              # Install dependencies, including bob, using npm ci
 make deps-upgrade      # Upgrade dependencies and refresh package-lock.json using bob updep
+make deps-override     # Sync overrides of vulnerable sub-dependencies using pkjutil sync-overrides, then npm install
 make rmdeps            # Remove node_modules using bob rmdep
 make style             # Check/format code using Prettier (bob style)
 make lint              # Run static analysis using ESLint (bob lint)
 make test              # Run unit tests using Mocha (bob test)
 make test-examples     # Run example shell scripts using bash
 make coverage          # Generate coverage reports using c8 (bob coverage)
-make complexity        # Run complexity analysis (bob complexity)
+make complexity        # Run complexity analysis using ESLint (bob complexity)
 make doc               # Generate documentation using JSDoc (bob doc)
 make package           # Build package (bob package)
 make install           # Link package locally using npm link
@@ -868,7 +869,7 @@ The Makefile (Suntory) orchestrates standard build targets, with `make ci` runni
 - lint              # 4. Static analysis (eslint)
 - test              # 5. Unit tests (mocha)
 - coverage          # 6. Coverage reports (c8)
-- complexity        # 7. Complexity analysis
+- complexity        # 7. Complexity analysis (eslint)
 - doc               # 8. Generate documentation (jsdoc)
 - package           # 9. Build distribution
 - reinstall         # 10. Clean install from package

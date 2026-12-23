@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: '26'
-      - run: npm ci
+      - run: make deps
       - run: npm exec --no -- bob updep build
       - uses: cliffano/save-changes-action@6544a7118505e9b97c5b0d4a811a6f2a31f2a12e # v2.1.0
         with:
