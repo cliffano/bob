@@ -1,5 +1,5 @@
 
-changed 1 package, and audited 699 packages in 582ms
+changed 1 package, and audited 699 packages in 1s
 
 284 packages are looking for funding
   run `npm fund` for details
