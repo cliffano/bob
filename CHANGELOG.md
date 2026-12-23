@@ -6,6 +6,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Changed
+- Upgrade Suntory to 1.17.0
+
 ## 6.0.1 - 2026-12-22
 ### Fixed
 - Fix invalid engines node range in package.json, whose stray quotes caused npm EBADENGINE warnings on every Node.js version

@@ -4,7 +4,7 @@
 ################################################################
 
 # Suntory info
-SUNTORY_VERSION = 1.14.1
+SUNTORY_VERSION = 1.17.0
 
 UPDATE_GH_ID = cliffano
 UPDATE_MAKEFILE = suntory
@@ -51,6 +51,7 @@ clean:
 # Install the Node.js package dependencies, including Bob, exactly as locked in package-lock.json
 deps:
 	$(call deps_extra)
+	$(call run_hook,x-pre-deps)
 	npm ci
 
 deps-extra-apt:
@@ -60,6 +61,10 @@ deps-extra-apt:
 
 deps-upgrade:
 	npm exec --no -- bob updep
+
+deps-override:
+	npm exec --no -- pkjutil sync-overrides
+	npm install
 
 rmdeps:
 	rm -rf node_modules/
@@ -240,4 +245,4 @@ release-patch:
 
 ################################################################
 
-.PHONY: $(1) all ci stage clean deps deps-extra-apt deps-upgrade rmdeps style lint complexity test test-integration test-examples coverage package install uninstall reinstall publish doc update-to-latest update-to-main update-to-version update-dotfiles update-partials release-major release-minor release-patch
+.PHONY: $(1) all ci stage clean deps deps-extra-apt deps-upgrade deps-override rmdeps style lint complexity test test-integration test-examples coverage package install uninstall reinstall publish doc update-to-latest update-to-main update-to-version update-dotfiles update-partials release-major release-minor release-patch
