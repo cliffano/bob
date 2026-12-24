@@ -7,7 +7,7 @@ description: Bob class for managing build task execution.
 
 # Bob
 
-<SourceLink href="/source/bob-js/#L20" label="bob.js:20" />
+<SourceLink href="/bob/doc/jsdoc/source/bob-js/#L20" label="bob.js:20" />
 
 Bob class for managing build task execution.
 
@@ -29,7 +29,7 @@ Constructor for initialising Bob.
 
 <MemberHeading id="build" depth="3" name="build" sig="build(taskNames:: Array, cb:: function)" />
 
-<MemberMeta sourceHref="/source/bob-js/#L43" sourceLabel="bob.js:43" />
+<MemberMeta sourceHref="/bob/doc/jsdoc/source/bob-js/#L43" sourceLabel="bob.js:43" />
 
 Bob is goin' to work! Execute specified tasks
 

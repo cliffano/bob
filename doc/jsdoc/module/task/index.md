@@ -7,7 +7,7 @@ description: Bob task loading module. Handles loading and parsing of task config
 
 # task
 
-<SourceLink href="/source/task-js/#L7" label="task.js:7" />
+<SourceLink href="/bob/doc/jsdoc/source/task-js/#L7" label="task.js:7" />
 
 Bob task loading module. Handles loading and parsing of task configuration files.
 
@@ -17,7 +17,7 @@ Bob task loading module. Handles loading and parsing of task configuration files
 
 <MemberHeading id="load" depth="3" name="load" sig="load(taskNames:: Array, dir:: String, cb:: function)" />
 
-<MemberMeta sourceHref="/source/task-js/#L21" sourceLabel="task.js:21" />
+<MemberMeta sourceHref="/bob/doc/jsdoc/source/task-js/#L21" sourceLabel="task.js:21" />
 
 Load Bob task configuration files in parallel. Only task files in specified taskNames will be loaded.
 

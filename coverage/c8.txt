@@ -1,8 +1,8 @@
-test | /home/runner/work/bob/bob/node_modules/mocha/bin/mocha.js --colors --reporter spec --recursive test/
+test | /home/runner/work/bob/bob/node_modules/mocha/bin/mocha.js --colors --reporter /home/runner/work/bob/bob/node_modules/mochawesome --reporter-options consoleReporter=spec,reportDir=.bob/test/mocha,reportFilename=index,json=false,quiet=true --recursive test/
 
 [0m[0m
 [0m  bob - _taskTypeNames[0m
-  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m[33m (69ms)[0m
+  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m[33m (57ms)[0m
 
 [0m  bob - _commands[0m
   [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (72ms)[0m
@@ -40,7 +40,7 @@ test | /home/runner/work/bob/bob/node_modules/mocha/bin/mocha.js --colors --repo
   [32m  [32m✔[39m[0m[90m should log failure message when an error occured with exit code[0m
 
 [0m  config - load[0m
-  [32m  [32m✔[39m[0m[90m should keep exactly the config fields named in taskNames when config is a JSON object[0m[33m (41ms)[0m
+  [32m  [32m✔[39m[0m[90m should keep exactly the config fields named in taskNames when config is a JSON object[0m[33m (45ms)[0m
   [32m  [32m✔[39m[0m[90m should either pass a config object or an error to callback when config file has any content[0m
 
 [0m  testconfig - load[0m
@@ -50,6 +50,25 @@ test | /home/runner/work/bob/bob/node_modules/mocha/bin/mocha.js --colors --repo
   [32m  [32m✔[39m[0m[90m should pass error to callback when config file is not valid JSON[0m
   [32m  [32m✔[39m[0m[90m should pass error to callback when config file is not a JSON object[0m
   [32m  [32m✔[39m[0m[90m should pass error when an error occurs while reading config file[0m
+
+[0m  eslint-formatter - format[0m
+  [32m  [32m✔[39m[0m[90m should print only the summary when there are no problems[0m
+  [32m  [32m✔[39m[0m[90m should list the problems of each file when there are problems[0m
+  [32m  [32m✔[39m[0m[90m should use zero position and current directory when they are missing[0m
+
+[0m  jsdoc-conf - config[0m
+  [32m  [32m✔[39m[0m[90m should enable markdown plugin and set a base path[0m
+
+[0m  jsdoc-conf - basePath[0m
+  [32m  [32m✔[39m[0m[90m should use repository url name when url is http://github.com/someowner/somerepo.git[0m
+  [32m  [32m✔[39m[0m[90m should use repository url name when url is git+https://github.com/someowner/somerepo.git[0m
+  [32m  [32m✔[39m[0m[90m should use repository url name when url is git@github.com:someowner/somerepo.git[0m
+  [32m  [32m✔[39m[0m[90m should use repository url name when url is https://github.com/someowner/somerepo/[0m
+  [32m  [32m✔[39m[0m[90m should use repository name when shorthand is someowner/somerepo[0m
+  [32m  [32m✔[39m[0m[90m should use repository name when shorthand is github:someowner/somerepo[0m
+  [32m  [32m✔[39m[0m[90m should use GITHUB_REPOSITORY when package.json has no repository[0m
+  [32m  [32m✔[39m[0m[90m should use root when repository is unknown and package.json is unreadable[0m
+  [32m  [32m✔[39m[0m[90m should use root when repository url has no name[0m
 
 [0m  resolver - resolve - fuzz[0m
   [32m  [32m✔[39m[0m[90m should return command unchanged when it has no node_modules reference[0m
@@ -79,7 +98,7 @@ test | /home/runner/work/bob/bob/node_modules/mocha/bin/mocha.js --colors --repo
 somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0m
 
 [0m  task - load[0m
-  [32m  [32m✔[39m[0m[90m should either pass all parsed tasks or an error to callback when task files have any content[0m[33m (38ms)[0m
+  [32m  [32m✔[39m[0m[90m should either pass all parsed tasks or an error to callback when task files have any content[0m
 
 [0m  testtask - load[0m
   [32m  [32m✔[39m[0m[90m should pass error to callback when one of the task files do not exist[0m
@@ -87,20 +106,23 @@ somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0
   [32m  [32m✔[39m[0m[90m should pass results to callback when all task files exist[0m
 
 
-[92m [0m[32m 54 passing[0m[90m (346ms)[0m
+[92m [0m[32m 67 passing[0m[90m (341ms)[0m
 
 SUCCESS | exit code 0
---------------|---------|----------|---------|---------|-------------------
-File          | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
---------------|---------|----------|---------|---------|-------------------
-All files     |     100 |      100 |     100 |     100 |                   
- bin          |     100 |      100 |     100 |     100 |                   
-  bob.js      |     100 |      100 |     100 |     100 |                   
- lib          |     100 |      100 |     100 |     100 |                   
-  bob.js      |     100 |      100 |     100 |     100 |                   
-  cli.js      |     100 |      100 |     100 |     100 |                   
-  config.js   |     100 |      100 |     100 |     100 |                   
-  resolver.js |     100 |      100 |     100 |     100 |                   
-  runner.js   |     100 |      100 |     100 |     100 |                   
-  task.js     |     100 |      100 |     100 |     100 |                   
---------------|---------|----------|---------|---------|-------------------
+----------------------|---------|----------|---------|---------|-------------------
+File                  | % Stmts | % Branch | % Funcs | % Lines | Uncovered Line #s 
+----------------------|---------|----------|---------|---------|-------------------
+All files             |     100 |      100 |     100 |     100 |                   
+ bin                  |     100 |      100 |     100 |     100 |                   
+  bob.js              |     100 |      100 |     100 |     100 |                   
+ conf/jsdoc           |     100 |      100 |     100 |     100 |                   
+  conf.js             |     100 |      100 |     100 |     100 |                   
+ lib                  |     100 |      100 |     100 |     100 |                   
+  bob.js              |     100 |      100 |     100 |     100 |                   
+  cli.js              |     100 |      100 |     100 |     100 |                   
+  config.js           |     100 |      100 |     100 |     100 |                   
+  eslint-formatter.js |     100 |      100 |     100 |     100 |                   
+  resolver.js         |     100 |      100 |     100 |     100 |                   
+  runner.js           |     100 |      100 |     100 |     100 |                   
+  task.js             |     100 |      100 |     100 |     100 |                   
+----------------------|---------|----------|---------|---------|-------------------

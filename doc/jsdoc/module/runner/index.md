@@ -7,7 +7,7 @@ description: Bob command execution module. Handles execution of individual and s
 
 # runner
 
-<SourceLink href="/source/runner-js/#L7" label="runner.js:7" />
+<SourceLink href="/bob/doc/jsdoc/source/runner-js/#L7" label="runner.js:7" />
 
 Bob command execution module. Handles execution of individual and series commands with output capture.
 
@@ -17,7 +17,7 @@ Bob command execution module. Handles execution of individual and series command
 
 <MemberHeading id="exec" depth="3" name="exec" sig="exec(command:: String, opts:: Object, cb:: function)" />
 
-<MemberMeta sourceHref="/source/runner-js/#L27" sourceLabel="runner.js:27" />
+<MemberMeta sourceHref="/bob/doc/jsdoc/source/runner-js/#L27" sourceLabel="runner.js:27" />
 
 Execute a single command and capture its output.
 
@@ -29,7 +29,7 @@ Execute a single command and capture its output.
 
 <MemberHeading id="execseries" depth="3" name="execSeries" sig="execSeries(commands:: Array, opts:: Object, cb:: function)" />
 
-<MemberMeta sourceHref="/source/runner-js/#L60" sourceLabel="runner.js:60" />
+<MemberMeta sourceHref="/bob/doc/jsdoc/source/runner-js/#L60" sourceLabel="runner.js:60" />
 
 Execute multiple commands in series.
 

@@ -7,7 +7,7 @@ description: Bob build automation module. Manages task execution, configuration 
 
 # bob
 
-<SourceLink href="/source/bob-js/#L7" label="bob.js:7" />
+<SourceLink href="/bob/doc/jsdoc/source/bob-js/#L7" label="bob.js:7" />
 
 Bob build automation module. Manages task execution, configuration loading, and command preparation.
 
@@ -17,7 +17,7 @@ Bob build automation module. Manages task execution, configuration loading, and 
 
 <MemberHeading id="bob" depth="3" name="Bob" sig="Bob" />
 
-<MemberMeta sourceHref="/source/bob-js/#L20" sourceLabel="bob.js:20" />
+<MemberMeta sourceHref="/bob/doc/jsdoc/source/bob-js/#L20" sourceLabel="bob.js:20" />
 
 Bob class for managing build task execution.
 

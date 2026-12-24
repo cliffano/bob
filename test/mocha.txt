@@ -1,10 +1,10 @@
 
 [0m[0m
 [0m  bob - _taskTypeNames[0m
-  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m[33m (43ms)[0m
+  [32m  [32m✔[39m[0m[90m should return app config types when set, otherwise the task default, always as an array[0m[33m (42ms)[0m
 
 [0m  bob - _commands[0m
-  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (47ms)[0m
+  [32m  [32m✔[39m[0m[90m should create one command per task type with only the defined parts for the Bob mode[0m[33m (50ms)[0m
 
 [0m  testbob - build[0m
   [32m  [32m✔[39m[0m[90m should construct commands and pass them to series[0m
@@ -50,6 +50,25 @@
   [32m  [32m✔[39m[0m[90m should pass error to callback when config file is not a JSON object[0m
   [32m  [32m✔[39m[0m[90m should pass error when an error occurs while reading config file[0m
 
+[0m  eslint-formatter - format[0m
+  [32m  [32m✔[39m[0m[90m should print only the summary when there are no problems[0m
+  [32m  [32m✔[39m[0m[90m should list the problems of each file when there are problems[0m
+  [32m  [32m✔[39m[0m[90m should use zero position and current directory when they are missing[0m
+
+[0m  jsdoc-conf - config[0m
+  [32m  [32m✔[39m[0m[90m should enable markdown plugin and set a base path[0m
+
+[0m  jsdoc-conf - basePath[0m
+  [32m  [32m✔[39m[0m[90m should use repository url name when url is http://github.com/someowner/somerepo.git[0m
+  [32m  [32m✔[39m[0m[90m should use repository url name when url is git+https://github.com/someowner/somerepo.git[0m
+  [32m  [32m✔[39m[0m[90m should use repository url name when url is git@github.com:someowner/somerepo.git[0m
+  [32m  [32m✔[39m[0m[90m should use repository url name when url is https://github.com/someowner/somerepo/[0m
+  [32m  [32m✔[39m[0m[90m should use repository name when shorthand is someowner/somerepo[0m
+  [32m  [32m✔[39m[0m[90m should use repository name when shorthand is github:someowner/somerepo[0m
+  [32m  [32m✔[39m[0m[90m should use GITHUB_REPOSITORY when package.json has no repository[0m
+  [32m  [32m✔[39m[0m[90m should use root when repository is unknown and package.json is unreadable[0m
+  [32m  [32m✔[39m[0m[90m should use root when repository url has no name[0m
+
 [0m  resolver - resolve - fuzz[0m
   [32m  [32m✔[39m[0m[90m should return command unchanged when it has no node_modules reference[0m
   [32m  [32m✔[39m[0m[90m should always return a string when package json has any content[0m
@@ -86,5 +105,5 @@ somedata  [32m  [32m✔[39m[0m[90m should use tmp dir when task is clean[0
   [32m  [32m✔[39m[0m[90m should pass results to callback when all task files exist[0m
 
 
-[92m [0m[32m 54 passing[0m[90m (253ms)[0m
+[92m [0m[32m 67 passing[0m[90m (260ms)[0m
 

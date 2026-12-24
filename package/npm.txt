@@ -2,16 +2,17 @@ npm notice
 npm notice 📦  bob@6.0.2-pre.0
 npm notice Tarball Contents
 npm notice 1.1kB LICENSE
-npm notice 5.6kB README.md
+npm notice 5.8kB README.md
 npm notice 70B bin/bob.js
 npm notice 1.4kB conf/commands.json
-npm notice 38B conf/jsdoc.json
+npm notice 2.1kB conf/jsdoc/conf.js
+npm notice 25B conf/jsdoc/package.json
 npm notice 151B conf/tasks/clean.json
-npm notice 231B conf/tasks/complexity.json
+npm notice 270B conf/tasks/complexity.json
 npm notice 354B conf/tasks/coverage.json
 npm notice 121B conf/tasks/dep.json
 npm notice 185B conf/tasks/depgraph.json
-npm notice 297B conf/tasks/doc.json
+npm notice 300B conf/tasks/doc.json
 npm notice 230B conf/tasks/lint.json
 npm notice 151B conf/tasks/package.json
 npm notice 121B conf/tasks/publish.json
@@ -20,11 +21,12 @@ npm notice 353B conf/tasks/site.json
 npm notice 171B conf/tasks/style.json
 npm notice 484B conf/tasks/test-acceptance.json
 npm notice 440B conf/tasks/test-integration.json
-npm notice 339B conf/tasks/test.json
+npm notice 610B conf/tasks/test.json
 npm notice 429B conf/tasks/updep.json
 npm notice 6.6kB lib/bob.js
 npm notice 2.8kB lib/cli.js
 npm notice 1.9kB lib/config.js
+npm notice 2.2kB lib/eslint-formatter.js
 npm notice 3.2kB lib/resolver.js
 npm notice 2.3kB lib/runner.js
 npm notice 1.7kB lib/task.js
@@ -33,10 +35,10 @@ npm notice Tarball Details
 npm notice name: bob
 npm notice version: 6.0.2-pre.0
 npm notice filename: bob-6.0.2-pre.0.tgz
-npm notice package size: 10.5 kB
-npm notice unpacked size: 33.6 kB
-npm notice shasum: 13443746b5ce240433669be6b1008898d7c75df1
-npm notice integrity: sha512-dRT+YRVViUUMK[...]zs0jqqBYBv/kA==
-npm notice total files: 28
+npm notice package size: 12.2 kB
+npm notice unpacked size: 38.4 kB
+npm notice shasum: 9945c316e19163b45e41c3a44bac01e3ddae76f8
+npm notice integrity: sha512-ParHD6GRDt6JW[...]jzzWb58Jfdb8w==
+npm notice total files: 30
 npm notice
 bob-6.0.2-pre.0.tgz

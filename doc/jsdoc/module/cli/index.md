@@ -7,7 +7,7 @@ description: Bob command-line interface module. Provides CLI command handling an
 
 # cli
 
-<SourceLink href="/source/cli-js/#L7" label="cli.js:7" />
+<SourceLink href="/bob/doc/jsdoc/source/cli-js/#L7" label="cli.js:7" />
 
 Bob command-line interface module. Provides CLI command handling and execution.
 
@@ -17,6 +17,6 @@ Bob command-line interface module. Provides CLI command handling and execution.
 
 <MemberHeading id="exec" depth="3" name="exec" sig="exec()" />
 
-<MemberMeta sourceHref="/source/cli-js/#L69" sourceLabel="cli.js:69" />
+<MemberMeta sourceHref="/bob/doc/jsdoc/source/cli-js/#L69" sourceLabel="cli.js:69" />
 
 Execute Bob CLI.

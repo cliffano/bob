@@ -7,7 +7,7 @@ description: Bob configuration loading module. Handles loading and filtering of 
 
 # config
 
-<SourceLink href="/source/config-js/#L7" label="config.js:7" />
+<SourceLink href="/bob/doc/jsdoc/source/config-js/#L7" label="config.js:7" />
 
 Bob configuration loading module. Handles loading and filtering of Bob configuration files.
 
@@ -17,7 +17,7 @@ Bob configuration loading module. Handles loading and filtering of Bob configura
 
 <MemberHeading id="load" depth="3" name="load" sig="load(taskNames:: Array, dir:: String, cb:: function)" />
 
-<MemberMeta sourceHref="/source/config-js/#L20" sourceLabel="config.js:20" />
+<MemberMeta sourceHref="/bob/doc/jsdoc/source/config-js/#L20" sourceLabel="config.js:20" />
 
 Load and filter Bob application configuration file. Config file will be filtered; fields not in taskNames will be removed.
 
