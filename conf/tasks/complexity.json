@@ -3,7 +3,7 @@
   "types": {
     "eslint": {
       "bin": "{bob}/node_modules/.bin/eslint",
-      "opts": "--no-config-lookup --rule 'complexity: [warn, 10]' --rule 'max-depth: [warn, 4]'",
+      "opts": "--no-config-lookup --format {bob}/lib/eslint-formatter.js --rule 'complexity: [warn, 10]' --rule 'max-depth: [warn, 4]'",
       "args": "lib"
     }
   }

@@ -6,8 +6,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Unreleased
 
+### Added
+- Add mochawesome HTML report to test task in .bob/test/mocha/ directory
+- Add mochawesome HTML report to test-integration task mocha type in .bob/test-integration/mocha/ directory
+
 ### Changed
 - Upgrade Suntory to 1.17.0
+
+### Fixed
+- Fix empty complexity report when there are no warnings, by always printing a summary of the checked files
+- Fix broken API documentation on GitHub Pages, by setting clean-jsdoc-theme base path to the repository name
 
 ## 6.0.1 - 2026-12-22
 ### Fixed

@@ -9,8 +9,8 @@
     "mocha": {
       "bin": "{bob}/node_modules/.bin/mocha",
       "opts": {
-        "human": "--colors --reporter spec --recursive",
-        "robot": "--reporter xunit --recursive"
+        "human": "--colors --reporter {bob}/node_modules/mochawesome --reporter-options consoleReporter=spec,reportDir=.bob/test-integration/mocha,reportFilename=index,json=false,quiet=true --recursive",
+        "robot": "--reporter {bob}/node_modules/mochawesome --reporter-options consoleReporter=xunit,reportDir=.bob/test-integration/mocha,reportFilename=index,json=false,quiet=true --recursive"
       },
       "args": "test-integration/"
     }
