@@ -78,7 +78,7 @@ In alphabetical order.
 | style | Style the code | [prettier](https://prettier.io) | - |
 | test | Execute unit test files in test/ directory, with an HTML report in .bob/test/mocha/ directory | [mocha](https://mochajs.org/) with [mochawesome](https://github.com/adamgruber/mochawesome) | [npm](http://www.npmjs.org) |
 | test-acceptance | Execute acceptance test files in test-acceptance/ directory | [mocha](https://mochajs.org/) | [cucumber](http://github.com/cucumber/cucumber-js) |
-| test-integration | Execute integration test files in test-integration/ directory | [mocha](https://mochajs.org/) | [cmdt](http://github.com/cliffano/cmdt) |
+| test-integration | Execute integration test files in test-integration/ directory, with an HTML report in .bob/test-integration/mocha/ directory when using mocha | [mocha](https://mochajs.org/) with [mochawesome](https://github.com/adamgruber/mochawesome) | [cmdt](http://github.com/cliffano/cmdt) |
 | updep | Upgrade all dependencies to latest version, then refresh package-lock.json to match, including transitive dependencies | [pkjutil](http://github.com/cliffano/pkjutil) + [npm](http://www.npmjs.org) | - |
 
 ## Config
