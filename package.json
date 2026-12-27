@@ -51,7 +51,8 @@
     "madge": "^8.0.0",
     "mkdirp": "^3.0.1",
     "mocha": "^12.0.3",
-    "pkjutil": "^3.4.0",
+    "mochawesome": "^8.1.1",
+    "pkjutil": "^3.4.1",
     "prettier": "^3.10.3",
     "rimraf": "^6.1.6"
   },
@@ -63,33 +64,33 @@
   "overrides": {
     "yargs": "^18.0.0",
     "cheerio-select@2": {
-      "css-what": "^8.1.0",
-      "domutils": "^4.1.0"
+      "css-what": "8.1.0",
+      "domutils": "4.1.2"
     },
     "cheerio@1": {
-      "domutils": "^4.1.0",
-      "parse5": "^8.1.1"
+      "domutils": "4.1.2",
+      "parse5": "8.1.1"
     },
     "css-select@5": {
-      "css-what": "^8.1.0",
-      "domutils": "^4.1.0"
+      "css-what": "8.1.0",
+      "domutils": "4.1.2"
     },
     "htmlparser2@10": {
-      "domutils": "^4.1.0"
+      "domutils": "4.1.2"
     },
     "mocha": {
-      "glob": "^14.0.6",
-      "minimatch": "^11.0.10"
+      "glob": "14.0.9",
+      "minimatch": "11.0.22"
     },
     "parse5-htmlparser2-tree-adapter@7": {
-      "parse5": "^8.1.1"
+      "parse5": "8.1.1"
     },
     "parse5-parser-stream@7": {
-      "parse5": "^8.1.1"
+      "parse5": "8.1.1"
     },
     "test-exclude@8": {
-      "glob": "^14.0.6",
-      "minimatch": "^11.0.10"
+      "glob": "14.0.9",
+      "minimatch": "11.0.22"
     }
   },
   "scripts": {},
