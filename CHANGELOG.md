@@ -12,9 +12,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Upgrade Suntory to 1.17.0
+- Upgrade pkjutil to 3.4.1, whose sync-overrides pins overrides to exact versions
 
 ### Fixed
 - Fix npm ci failing on Node.js 22 (npm 10) when a newer version within an override range is published, by pinning the managed overrides to the locked versions
+- Fix test-exclude override of vulnerable minimatch not being applied, by re-resolving its stale package-lock.json entry
 - Fix empty complexity report when there are no warnings, by always printing a summary of the checked files
 - Fix broken API documentation on GitHub Pages, by setting clean-jsdoc-theme base path to the repository name
 
