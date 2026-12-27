@@ -1,20 +1,20 @@
 - Loading renderer
-[32m✔[39m Loading renderer (716ms)
+[32m✔[39m Loading renderer (363ms)
 - Validating options
-[32m✔[39m Validating options (2ms)
+[32m✔[39m Validating options (1ms)
 - Reading sources & docs
-[32m✔[39m Reading sources & docs (6ms)
+[32m✔[39m Reading sources & docs (3ms)
 - Resolving prose images
 [32m✔[39m Resolving prose images (2ms)
 - Generating pages
-[32m✔[39m Generating pages (118ms)
+[32m✔[39m Generating pages (81ms)
 - Rendering site
-[32m✔[39m Rendering site (517ms)
+[32m✔[39m Rendering site (323ms)
 - Cleaning output
-[32m✔[39m Cleaning output (7ms)
+[32m✔[39m Cleaning output (6ms)
 - Writing files
-[32m✔[39m Writing files (15ms)
-clean-jsdoc-theme — build complete in 0.52s
+[32m✔[39m Writing files (10ms)
+clean-jsdoc-theme — build complete in 0.32s
 Output: .bob/doc/jsdoc/  (17 pages, 27 assets)
 
   Route                                            Size    (gzip)
@@ -38,8 +38,8 @@ Output: .bob/doc/jsdoc/  (17 pages, 27 assets)
   /source/task-js                               17.6 kB    4.2 kB
 ─────────────────────────────────────────────────────────────────
   Assets
-  _assets/styles.my5jf6up-f41b542a.css          45.0 kB    8.5 kB
-  _assets/search-index.my5jf6up-f41b542a.json   11.1 kB    2.8 kB
+  _assets/styles.my5k0hvt-f41b542a.css          45.0 kB    8.5 kB
+  _assets/search-index.my5k0hvt-f41b542a.json   11.1 kB    2.8 kB
   _islands/theme-toggle-4W6SMI5A.js               818 B     451 B
   _islands/settings-L67AN32P.js                   814 B     447 B
   _islands/code-viewer-JHS3I6AM.js                880 B     467 B
