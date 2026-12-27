@@ -2,7 +2,7 @@ npm notice
 npm notice 📦  bob@6.0.2-pre.0
 npm notice Tarball Contents
 npm notice 1.1kB LICENSE
-npm notice 5.8kB README.md
+npm notice 5.9kB README.md
 npm notice 70B bin/bob.js
 npm notice 1.4kB conf/commands.json
 npm notice 2.1kB conf/jsdoc/conf.js
@@ -20,7 +20,7 @@ npm notice 159B conf/tasks/rmdep.json
 npm notice 353B conf/tasks/site.json
 npm notice 171B conf/tasks/style.json
 npm notice 484B conf/tasks/test-acceptance.json
-npm notice 440B conf/tasks/test-integration.json
+npm notice 734B conf/tasks/test-integration.json
 npm notice 610B conf/tasks/test.json
 npm notice 429B conf/tasks/updep.json
 npm notice 6.6kB lib/bob.js
@@ -36,9 +36,9 @@ npm notice name: bob
 npm notice version: 6.0.2-pre.0
 npm notice filename: bob-6.0.2-pre.0.tgz
 npm notice package size: 12.2 kB
-npm notice unpacked size: 38.4 kB
-npm notice shasum: 9945c316e19163b45e41c3a44bac01e3ddae76f8
-npm notice integrity: sha512-ParHD6GRDt6JW[...]jzzWb58Jfdb8w==
+npm notice unpacked size: 38.8 kB
+npm notice shasum: 53cbaa05acd2a18c1b59a591987b3f311f190ad0
+npm notice integrity: sha512-X4zYDklT1UVtj[...]lkOc/Alx+9fXQ==
 npm notice total files: 30
 npm notice
 bob-6.0.2-pre.0.tgz

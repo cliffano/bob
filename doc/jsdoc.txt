@@ -1,25 +1,25 @@
 - Loading renderer
-[32m✔[39m Loading renderer (731ms)
+[32m✔[39m Loading renderer (369ms)
 - Validating options
 [32m✔[39m Validating options (1ms)
 - Reading sources & docs
-[32m✔[39m Reading sources & docs (5ms)
+[32m✔[39m Reading sources & docs (4ms)
 - Resolving prose images
-[32m✔[39m Resolving prose images (3ms)
+[32m✔[39m Resolving prose images (2ms)
 - Generating pages
-[32m✔[39m Generating pages (126ms)
+[32m✔[39m Generating pages (79ms)
 - Rendering site
-[32m✔[39m Rendering site (454ms)
+[32m✔[39m Rendering site (318ms)
 - Cleaning output
 [32m✔[39m Cleaning output (8ms)
 - Writing files
-[32m✔[39m Writing files (13ms)
-clean-jsdoc-theme — build complete in 0.45s
+[32m✔[39m Writing files (9ms)
+clean-jsdoc-theme — build complete in 0.32s
 Output: .bob/doc/jsdoc/  (17 pages, 27 assets)
 
   Route                                            Size    (gzip)
 ─────────────────────────────────────────────────────────────────
-  /                                             72.7 kB    8.9 kB
+  /                                             72.9 kB    8.9 kB
   /module/bob                                   28.1 kB    5.4 kB
   /module/bob/bob                               31.4 kB    5.8 kB
   /module/cli                                   28.1 kB    5.4 kB
@@ -38,8 +38,8 @@ Output: .bob/doc/jsdoc/  (17 pages, 27 assets)
   /source/task-js                               17.6 kB    4.2 kB
 ─────────────────────────────────────────────────────────────────
   Assets
-  _assets/styles.my19weaz-5aa580ea.css          45.0 kB    8.5 kB
-  _assets/search-index.my19weaz-5aa580ea.json   11.0 kB    2.8 kB
+  _assets/styles.my5j4mjw-f41b542a.css          45.0 kB    8.5 kB
+  _assets/search-index.my5j4mjw-f41b542a.json   11.1 kB    2.8 kB
   _islands/theme-toggle-4W6SMI5A.js               818 B     451 B
   _islands/settings-L67AN32P.js                   814 B     447 B
   _islands/code-viewer-JHS3I6AM.js                880 B     467 B
@@ -57,4 +57,4 @@ Output: .bob/doc/jsdoc/  (17 pages, 27 assets)
   _islands/chunk-VUN7Q2EE.js                   593.3 kB  138.6 kB
   _assets/avatar.2d3de63b.jpg                    3.1 kB    2.9 kB
 ─────────────────────────────────────────────────────────────────
-  HTML 461.5 kB · Markdown 16.8 kB · Assets 664.9 kB · Total 1.1 MB
+  HTML 461.8 kB · Markdown 17.3 kB · Assets 665.0 kB · Total 1.1 MB
