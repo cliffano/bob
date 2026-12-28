@@ -1,20 +1,20 @@
 - Loading renderer
-[32m✔[39m Loading renderer (363ms)
+[32m✔[39m Loading renderer (499ms)
 - Validating options
 [32m✔[39m Validating options (1ms)
 - Reading sources & docs
-[32m✔[39m Reading sources & docs (3ms)
+[32m✔[39m Reading sources & docs (6ms)
 - Resolving prose images
 [32m✔[39m Resolving prose images (2ms)
 - Generating pages
-[32m✔[39m Generating pages (81ms)
+[32m✔[39m Generating pages (112ms)
 - Rendering site
-[32m✔[39m Rendering site (323ms)
+[32m✔[39m Rendering site (476ms)
 - Cleaning output
-[32m✔[39m Cleaning output (6ms)
+[32m✔[39m Cleaning output (7ms)
 - Writing files
-[32m✔[39m Writing files (10ms)
-clean-jsdoc-theme — build complete in 0.32s
+[32m✔[39m Writing files (11ms)
+clean-jsdoc-theme — build complete in 0.47s
 Output: .bob/doc/jsdoc/  (17 pages, 27 assets)
 
   Route                                            Size    (gzip)
@@ -38,23 +38,23 @@ Output: .bob/doc/jsdoc/  (17 pages, 27 assets)
   /source/task-js                               17.6 kB    4.2 kB
 ─────────────────────────────────────────────────────────────────
   Assets
-  _assets/styles.my5k0hvt-f41b542a.css          45.0 kB    8.5 kB
-  _assets/search-index.my5k0hvt-f41b542a.json   11.1 kB    2.8 kB
-  _islands/theme-toggle-4W6SMI5A.js               818 B     451 B
-  _islands/settings-L67AN32P.js                   814 B     447 B
-  _islands/code-viewer-JHS3I6AM.js                880 B     467 B
-  _islands/embed-UXLVSMFU.js                      899 B     524 B
-  _islands/playground-KXSF5HFW.js                 957 B     526 B
+  _assets/styles.my7ekp83-f41b542a.css          45.0 kB    8.5 kB
+  _assets/search-index.my7ekp83-f41b542a.json   11.1 kB    2.8 kB
+  _islands/theme-toggle-TSWJMPLW.js               818 B     450 B
+  _islands/settings-36T5K3U2.js                   814 B     446 B
+  _islands/code-viewer-JDKMRZOS.js                880 B     467 B
+  _islands/embed-FE2IEIA7.js                      899 B     522 B
+  _islands/playground-45464ETZ.js                 957 B     526 B
   _islands/tabs-NRSQKCSU.js                      1.7 kB     775 B
-  _islands/sidebar-UHD33MBF.js                    818 B     449 B
-  _islands/mobile-nav-IHXMZTUN.js                 816 B     450 B
-  _islands/toc-2I2QOAUS.js                        809 B     444 B
-  _islands/toc-mobile-KB7QXA4L.js                 816 B     449 B
-  _islands/cmdk-KDMFKD5R.js                       815 B     448 B
-  _islands/code-tabs-OK23IAQP.js                  820 B     450 B
-  _islands/copy-btn-WEQK2ISB.js                   706 B     442 B
-  _islands/copy-page-RJESVUKM.js                  815 B     450 B
-  _islands/chunk-VUN7Q2EE.js                   593.3 kB  138.6 kB
+  _islands/sidebar-2B3LCYSC.js                    818 B     448 B
+  _islands/mobile-nav-KT764FZR.js                 816 B     449 B
+  _islands/toc-HD4TA3IG.js                        809 B     443 B
+  _islands/toc-mobile-BKVU3Z3Z.js                 816 B     448 B
+  _islands/cmdk-KJ3H2X27.js                       815 B     447 B
+  _islands/code-tabs-C56QW7VB.js                  820 B     449 B
+  _islands/copy-btn-R3HWD4ZQ.js                   706 B     442 B
+  _islands/copy-page-ARRQL5RI.js                  815 B     448 B
+  _islands/chunk-PCUCGOFS.js                   593.4 kB  138.6 kB
   _assets/avatar.2d3de63b.jpg                    3.1 kB    2.9 kB
 ─────────────────────────────────────────────────────────────────
-  HTML 461.8 kB · Markdown 17.3 kB · Assets 665.0 kB · Total 1.1 MB
+  HTML 461.8 kB · Markdown 17.3 kB · Assets 665.1 kB · Total 1.1 MB
