@@ -1,20 +1,20 @@
 - Loading renderer
-[32m✔[39m Loading renderer (499ms)
+[32m✔[39m Loading renderer (718ms)
 - Validating options
-[32m✔[39m Validating options (1ms)
+[32m✔[39m Validating options (4ms)
 - Reading sources & docs
-[32m✔[39m Reading sources & docs (6ms)
+[32m✔[39m Reading sources & docs (2ms)
 - Resolving prose images
-[32m✔[39m Resolving prose images (2ms)
+[32m✔[39m Resolving prose images (3ms)
 - Generating pages
-[32m✔[39m Generating pages (112ms)
+[32m✔[39m Generating pages (116ms)
 - Rendering site
-[32m✔[39m Rendering site (476ms)
+[32m✔[39m Rendering site (452ms)
 - Cleaning output
 [32m✔[39m Cleaning output (7ms)
 - Writing files
-[32m✔[39m Writing files (11ms)
-clean-jsdoc-theme — build complete in 0.47s
+[32m✔[39m Writing files (13ms)
+clean-jsdoc-theme — build complete in 0.45s
 Output: .bob/doc/jsdoc/  (17 pages, 27 assets)
 
   Route                                            Size    (gzip)
@@ -38,8 +38,8 @@ Output: .bob/doc/jsdoc/  (17 pages, 27 assets)
   /source/task-js                               17.6 kB    4.2 kB
 ─────────────────────────────────────────────────────────────────
   Assets
-  _assets/styles.my7ekp83-f41b542a.css          45.0 kB    8.5 kB
-  _assets/search-index.my7ekp83-f41b542a.json   11.1 kB    2.8 kB
+  _assets/styles.my81tb87-f41b542a.css          45.0 kB    8.5 kB
+  _assets/search-index.my81tb87-f41b542a.json   11.1 kB    2.8 kB
   _islands/theme-toggle-TSWJMPLW.js               818 B     450 B
   _islands/settings-36T5K3U2.js                   814 B     446 B
   _islands/code-viewer-JDKMRZOS.js                880 B     467 B
